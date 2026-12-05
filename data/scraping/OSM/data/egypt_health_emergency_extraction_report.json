@@ -1,0 +1,258 @@
+{
+    "extraction_date": "2026-12-05T19:57:58.432016+00:00",
+    "total_facilities": 2789,
+    "facility_group_counts": {
+        "medical": 2356,
+        "emergency_service": 432,
+        "emergency_equipment": 1
+    },
+    "facility_type_counts": {
+        "pharmacy": 883,
+        "hospital": 641,
+        "clinic": 451,
+        "police": 300,
+        "doctor": 107,
+        "optician": 74,
+        "dentist": 66,
+        "fire_station": 55,
+        "laboratory": 42,
+        "lifeguard": 25,
+        "nursing_home": 19,
+        "assembly_point": 19,
+        "emergency_ward_entrance": 17,
+        "ambulance_station": 16,
+        "unclassified_healthcare": 16,
+        "medical_supply": 15,
+        "centre": 9,
+        "hyperbaric_chamber": 8,
+        "physiotherapist": 7,
+        "hospice": 3,
+        "counselling": 3,
+        "sample_collection": 3,
+        "optometrist": 2,
+        "syndicate": 1,
+        "center": 1,
+        "مركز_صحي": 1,
+        "alternative": 1,
+        "defibrillator": 1,
+        "psychotherapist": 1,
+        "community_health_worker": 1,
+        "rehabilitation": 1
+    },
+    "osm_type_counts": {
+        "node": 2322,
+        "way": 459,
+        "relation": 8
+    },
+    "valid_coordinates": 2789,
+    "outside_egypt_bbox": 0,
+    "repaired_geometries": 0,
+    "missing_names": 712,
+    "most_common_osm_tags": [
+        [
+            "visible",
+            2789
+        ],
+        [
+            "amenity",
+            2497
+        ],
+        [
+            "lat",
+            2322
+        ],
+        [
+            "lon",
+            2322
+        ],
+        [
+            "name",
+            2077
+        ],
+        [
+            "healthcare",
+            1410
+        ],
+        [
+            "name:ar",
+            1342
+        ],
+        [
+            "name:en",
+            849
+        ],
+        [
+            "addr:street",
+            430
+        ],
+        [
+            "phone",
+            316
+        ],
+        [
+            "opening_hours",
+            295
+        ],
+        [
+            "healthcare:speciality",
+            262
+        ],
+        [
+            "addr:housenumber",
+            224
+        ],
+        [
+            "operator",
+            206
+        ],
+        [
+            "emergency",
+            203
+        ],
+        [
+            "addr:city",
+            188
+        ],
+        [
+            "building",
+            177
+        ],
+        [
+            "check_date",
+            156
+        ],
+        [
+            "addr:postcode",
+            151
+        ],
+        [
+            "contact:facebook",
+            138
+        ],
+        [
+            "shop",
+            112
+        ],
+        [
+            "website",
+            110
+        ],
+        [
+            "mobile",
+            109
+        ],
+        [
+            "alt_name",
+            105
+        ],
+        [
+            "dispensing",
+            95
+        ],
+        [
+            "addr:street:en",
+            91
+        ],
+        [
+            "addr:country",
+            88
+        ],
+        [
+            "addr:district:en",
+            88
+        ],
+        [
+            "addr:province:en",
+            87
+        ],
+        [
+            "addr:district",
+            86
+        ],
+        [
+            "addr:province",
+            85
+        ],
+        [
+            "addr:subdistrict",
+            74
+        ],
+        [
+            "addr:subdistrict:en",
+            74
+        ],
+        [
+            "operator:type",
+            71
+        ],
+        [
+            "email",
+            66
+        ],
+        [
+            "wheelchair",
+            55
+        ],
+        [
+            "alt_name:ar",
+            52
+        ],
+        [
+            "level",
+            50
+        ],
+        [
+            "short_name",
+            48
+        ],
+        [
+            "alt_name:en",
+            39
+        ],
+        [
+            "short_name:en",
+            38
+        ],
+        [
+            "payment:cash",
+            33
+        ],
+        [
+            "internet_access",
+            32
+        ],
+        [
+            "description",
+            31
+        ],
+        [
+            "contact:whatsapp",
+            30
+        ],
+        [
+            "drive_through",
+            27
+        ],
+        [
+            "payment:credit_cards",
+            25
+        ],
+        [
+            "source",
+            20
+        ],
+        [
+            "note",
+            19
+        ],
+        [
+            "payment:debit_cards",
+            19
+        ]
+    ],
+    "output_files": [
+        "egypt_health_emergency.parquet",
+        "egypt_health_emergency.csv",
+        "egypt_health_emergency_validation_issues.csv"
+    ]
+}
