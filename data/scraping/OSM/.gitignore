@@ -1,0 +1,6 @@
+# OSM extracts (large)
+*.osm.pbf
+*.pbf
+
+# Boundary files
+*.geojson
