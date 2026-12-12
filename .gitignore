@@ -1,0 +1,19 @@
+# python
+__pycache__/
+*.py[cod]
+*.sqlite3
+.venv/
+venv/
+.env
+private_media/
+
+# node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.env.local
+
+# ide
+.vscode/
+.idea/
+*.log

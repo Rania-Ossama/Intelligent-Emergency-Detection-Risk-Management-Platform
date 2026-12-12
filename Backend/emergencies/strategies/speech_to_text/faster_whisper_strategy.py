@@ -1,8 +1,6 @@
-
 from functools import lru_cache
 
 from django.conf import settings
-from faster_whisper import WhisperModel
 
 from .base import (
     SpeechToTextStrategy,
@@ -22,6 +20,12 @@ def load_whisper_model(model_size, device, compute_type):
     The same model is reused instead of loading it
     for every emergency report.
     """
+    try:
+        from faster_whisper import WhisperModel
+    except ImportError as exc:
+        raise TranscriptionError(
+            "faster-whisper is not installed in this environment."
+        ) from exc
 
     return WhisperModel(
         model_size,
@@ -78,8 +82,7 @@ class FasterWhisperStrategy(SpeechToTextStrategy):
                 vad_filter=True,
             )
 
-            # The segments object is a generator.
-            # We must iterate over it to obtain the transcript.
+            # iterate over segment generator to collect full transcript
             transcript_parts = [
                 segment.text.strip()
                 for segment in segments

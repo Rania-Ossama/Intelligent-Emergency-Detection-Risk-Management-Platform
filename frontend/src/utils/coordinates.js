@@ -1,0 +1,2 @@
+export function parseCoords(s){let m=s.trim().match(/^(-?\d+(?:\.\d+)?)\s*[,،]\s*(-?\d+(?:\.\d+)?)$/);if(!m)return null;let a=[+m[1],+m[2]];return Math.abs(a[0])<=90&&Math.abs(a[1])<=180?a:null}
+export function hav(a,b){const rad=n=>n*Math.PI/180;let dlat=rad(b.lat-a[0]),dlon=rad(b.lon-a[1]);let h=Math.sin(dlat/2)**2+Math.cos(rad(a[0]))*Math.cos(rad(b.lat))*Math.sin(dlon/2)**2;return 6371*2*Math.asin(Math.sqrt(Math.min(1,h)))}
