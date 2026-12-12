@@ -56,7 +56,7 @@ Open `http://localhost:5173` in your browser. (`frontend/.env` and `frontend/.en
 
 ---
 
-## Yousef's API Development and Integration Parts
+## API Development and Integration Parts
 
 ### Backend Unification, Auth, and Emergency REST API
 
