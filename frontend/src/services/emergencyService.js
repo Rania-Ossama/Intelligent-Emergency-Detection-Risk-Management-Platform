@@ -1,0 +1,3 @@
+// Demo-only classification. Replace with Django adapter when the API contract is available.
+export function classify(text){const patterns={fire:/\b(fire|smoke|burning|flames|explosion)\b|حريق|دخان|نار|اشتعال|حرايق|حريكه/i,accident:/\b(accident|crash|collision|overturned|hit by)\b|حادث|حادثة|تصادم|عربية خبطت|انقلاب/i,medical:/\b(chest pain|heart|unconscious|breathing|bleeding|injured|stroke|seizure|ambulance|fainted|pain)\b|إغماء|اغماء|نزيف|قلب|تنفس|مريض|إسعاف|اسعاف|تعبان|مصاب|ألم/i};let matches=Object.keys(patterns).filter(k=>patterns[k].test(text));return matches.length===1?matches[0]:null}
+export async function classifyEmergency(text) { return classify(text); }

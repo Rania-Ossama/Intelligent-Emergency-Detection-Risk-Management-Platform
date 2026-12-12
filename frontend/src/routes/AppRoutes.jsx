@@ -1,19 +1,10 @@
-import { Routes, Route } from "react-router";
-
-import HomePage from "../features/home/pages/HomePage";
-import FindPage from "../features/find/pages/FindPage";
-import RequestPage from "../features/request/pages/RequestPage";
-import NotFoundPage from "./NotFoundPage";
-
-function AppRoutes() {
-  return (
-    <Routes>
-      <Route path="/" element={<HomePage />} />
-      <Route path="/find" element={<FindPage />} />
-      <Route path="/request" element={<RequestPage />} />
-      <Route path="*" element={<NotFoundPage />} />
-    </Routes>
-  );
+import { Routes, Route } from 'react-router';
+import MainLayout from '../layouts/MainLayout';
+import HomePage from '../features/home/pages/HomePage';
+import FindPage from '../features/find/pages/FindPage';
+import HospitalDetailsPage from '../features/find/pages/HospitalDetailsPage';
+import RequestPage from '../features/request/pages/RequestPage';
+import NotFoundPage from './NotFoundPage';
+export default function AppRoutes() {
+  return <Routes><Route element={<MainLayout />}><Route index element={<HomePage />} /><Route path="find" element={<FindPage />} /><Route path="find/hospital/:hospitalId" element={<HospitalDetailsPage />} /><Route path="request" element={<RequestPage />} /><Route path="*" element={<NotFoundPage />} /></Route></Routes>;
 }
-
-export default AppRoutes;

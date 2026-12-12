@@ -1,0 +1,33 @@
+import assert from 'node:assert/strict';
+import { parseCoords, hav } from '../src/utils/coordinates.js';
+import { getNearbyHospitals, getHospitalById, realHospitalSearch } from '../src/services/hospitalService.js';
+import { classify, classifyEmergency } from '../src/services/emergencyService.js';
+import { translations } from '../src/constants/translations.js';
+import { samples, hospitals } from '../src/mocks/hospitals.js';
+assert.deepEqual(parseCoords('30.03, 31.21'), [30.03, 31.21]);
+assert.deepEqual(parseCoords('30.03، 31.21'), [30.03, 31.21]);
+assert.equal(parseCoords('91, 31'), null);
+assert.equal(parseCoords('Dokki'), null);
+assert.equal(parseCoords('30, 181'), null);
+assert.equal(hav([30, 31], { lat: 30, lon: 31 }), 0);
+assert.equal(getNearbyHospitals(null).length, 0);
+for (const [sample, id] of [['dokki','A'], ['maadi','B'], ['nasr','C']]) {
+  const results = getNearbyHospitals(samples[sample]);
+  assert.equal(results[0].id, id);
+  assert.equal(results.length, hospitals.length);
+  assert.ok(results.every((row, index) => index === 0 || row.d >= results[index - 1].d));
+}
+assert.equal(getHospitalById('invalid'), undefined);
+assert.equal(getHospitalById('A').name, 'sampleA');
+assert.ok(realHospitalSearch({ coords: [30,31] }).startsWith('https://www.google.com/maps/search/?api=1&query='));
+assert.equal(classify('There is a fire'), 'fire');
+assert.equal(classify('A road accident'), 'accident');
+assert.equal(classify('Chest pain'), 'medical');
+assert.equal(classify('حريق'), 'fire');
+assert.equal(classify('حادث طريق'), 'accident');
+assert.equal(classify('نزيف'), 'medical');
+assert.equal(classify('car accident and injured'), null);
+assert.equal(classify('unknown emergency'), null);
+assert.equal(await classifyEmergency('smoke'), 'fire');
+assert.deepEqual(Object.keys(translations.en).sort(), Object.keys(translations.ar).sort());
+console.log('PASS: coordinates, nearest-hospital ordering, sample data, demo classification and bilingual translation keys.');
