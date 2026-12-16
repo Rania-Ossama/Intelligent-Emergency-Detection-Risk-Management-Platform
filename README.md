@@ -34,7 +34,7 @@ Evaluated on **50 held-out clips** from `MightyStudent/Egyptian-ASR-MGB-3` using
 
 ## 3. Next Steps for Team Alignment
 
-1. **Dalia and Omar:** Run candidate models (such as **Voxtral**) on the same `MightyStudent/Egyptian-ASR-MGB-3` test split using `arabic_metrics.py` so WER, CER, and latency are directly comparable.
+1. Run candidate models (such as **Voxtral**) on the same `MightyStudent/Egyptian-ASR-MGB-3` test split using `arabic_metrics.py` so WER, CER, and latency are directly comparable.
 2. **Final Selection:** Compare everyone's results together and pick the winning ASR model.
 3. **Backend Integration:** Convert/plug the selected model into `Backend/emergencies/strategies/speech_to_text/` so `/api/v1/emergencies/transcribe/` and `/api/v1/emergencies/reports/` pass transcribed Egyptian text to Mariam's classifier.
 
