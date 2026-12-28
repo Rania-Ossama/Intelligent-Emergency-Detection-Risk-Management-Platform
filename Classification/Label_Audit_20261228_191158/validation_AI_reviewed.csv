@@ -1,0 +1,221 @@
+﻿review_id,text,reviewer_label,notes,needs_human_review,review_method
+validation_0001,في موقعين على الماب ومفيش شرح,Unclear,Location-only ambiguity; a routine map question and an incomplete report are both plausible.,True,ai_assisted_text_only
+validation_0002,حد بيبتز صاحبتي من بروفايل مزيف,Out of Scope,,False,ai_assisted_text_only
+validation_0003,الحقوا الورشة الصغيرة بتاعة العفش، بتولع! السقف الصاج طالع من عنده دخان ونار,Fire,,False,ai_assisted_text_only
+validation_0004,مادة كيماوية واقعة على الأرض,Out of Scope,"A chemical material is on the floor, but its hazard, urgency and release are not specified.",True,ai_assisted_text_only
+validation_0005,فين صيدلية فاتحة جنب الميدان؟ هشتري الشامبو اللي طلبه الدكتور، أنا هعدي في طريقي من الشغل وعايز أتأكد إنها مفتوحة في الوقت ده,Non-Emergency,,False,ai_assisted_text_only
+validation_0006,أنا مش قادر أحدد القسم اللي هيفهم طلبي، ممكن الأول نتكلم وأوضح لكم الموضوع قبل التحويل؟,Unclear,,False,ai_assisted_text_only
+validation_0007,عمال اتنقلوا لشغل بالإجبار,Out of Scope,,False,ai_assisted_text_only
+validation_0008,في راكب بيحاول يمنع الناس من المغادرة وبيهددهم، طالبين مساعدة الأمن المسؤول عن النقل العام بخصوص التصرف ده,Out of Scope,,False,ai_assisted_text_only
+validation_0009,أنا حامل والوجع جاي ورا بعضه والمية نزلت,Medical,,False,ai_assisted_text_only
+validation_0010,وصلني إيميل فيه ابتزاز إلكتروني,Out of Scope,,False,ai_assisted_text_only
+validation_0011,أختار أنهي خدمة هنا؟,Unclear,"Service selection without incident details; Unclear under the incomplete-report rule, possibly Non-Emergency if this is only interface help.",True,ai_assisted_text_only
+validation_0012,ممكن رقم صيدلية في المنطقة؟,Non-Emergency,,False,ai_assisted_text_only
+validation_0013,نفايات كيماوية سايبة في المكان,Out of Scope,Chemical waste is reported without an explicit spill or exposure; the hazard may be a routine environmental complaint.,True,ai_assisted_text_only
+validation_0014,ألو... أنا كنت هقول لكم إن في، معلش مش قادر أكمل الكلمة، أنا بحاول أفتكر كنت هقول إيه قبل ما الكلام يتقطع مني خالص,Unclear,,False,ai_assisted_text_only
+validation_0015,أنا حامل وحاسة إن الولادة بدأت,Medical,,False,ai_assisted_text_only
+validation_0016,في تهديدات جوه وسيلة النقل,Out of Scope,,False,ai_assisted_text_only
+validation_0017,في عاملات بيشتكوا من إن ناس بيتحكموا في شغلهم وأوراقهم وبيمنعوهم من إنهاء العمل، عايزين نطلب تدخل حماية مختصة,Out of Scope,,False,ai_assisted_text_only
+validation_0018,الحقوا الورشة الصغيرة بتاعة العفش، بتولع!,Fire,,False,ai_assisted_text_only
+validation_0019,الشركة بلغتنا إن فيه مادة كيميائية انتشرت في جزء من المكان، معندناش تقرير عن أي إصابة ومحتاجين فريق متخصص,Out of Scope,,False,ai_assisted_text_only
+validation_0020,مراتي ولادتها قربت ومش قادرة تنزل السلم من الوجع,Medical,,False,ai_assisted_text_only
+validation_0021,في تسرب مادة كيميائية داخل المعمل ومفيش معلومات عن إصابات أو نار، محتاجين فريق السلامة المختص يراجع الوضع,Out of Scope,,False,ai_assisted_text_only
+validation_0022,كنت بشتغل في الورشة ولقيت النار ناحية الرف، طلعت من الباب واللي معايا ورايا,Fire,,False,ai_assisted_text_only
+validation_0023,في راكب بيهدد السواق,Out of Scope,,False,ai_assisted_text_only
+validation_0024,كان في حاجة وفجأة يعني,Unclear,,False,ai_assisted_text_only
+validation_0025,المعلومة اللي عندي فيها اسم كوبري لكن مش عارف بيتكلم عن مكانه هو ولا المكان اللي بيحكي عنه، مفيش توضيح,Unclear,,False,ai_assisted_text_only
+validation_0026,في شخص بيوجه تهديدات للركاب جوه القطر ومفيش إصابات معروفة، محتاجين نبلغ شرطة النقل بالموضوع,Out of Scope,,False,ai_assisted_text_only
+validation_0027,ورشة النجارة ولعت,Fire,,False,ai_assisted_text_only
+validation_0028,كان في حاجة وفجأة يعني، مش فاهم اللي عايز أقوله,Unclear,,False,ai_assisted_text_only
+validation_0029,في واحدة حامل هنا والولادة شكلها هتحصل دلوقتي، أهلها معاها عند الباب,Medical,,False,ai_assisted_text_only
+validation_0030,في ابتزاز عن طريق منصة الصور,Out of Scope,,False,ai_assisted_text_only
+validation_0031,بحاول أعمل طلب من الموبايل ومطلوب مني أحدد نوعه، وأنا لسه معرفش التصنيف المناسب للكلام اللي عندي,Unclear,,False,ai_assisted_text_only
+validation_0032,ألو، هو حد بيسمعني ولا...,Unclear,,False,ai_assisted_text_only
+validation_0033,الخانة دي بتاعة انهي جهة؟,Unclear,An interface question without incident information could also be a non-emergency support request.,True,ai_assisted_text_only
+validation_0034,محتاجين متخصص في تسريب كيماويات,Out of Scope,,False,ai_assisted_text_only
+validation_0035,الصيدلية بتقبل الدفع بالكارت؟ طلبت شوية حاجات للعناية بالبشرة,Non-Emergency,,False,ai_assisted_text_only
+validation_0036,الموقع مديلي اختيارات كتير للخدمات ومش متأكد أختار إيه قبل ما أوضح سبب التواصل، ممكن توجهوني؟,Unclear,,False,ai_assisted_text_only
+validation_0037,محتاج إسعاف للراكب اللي اتخبط من ناحية الشباك,Road Accident,"A passenger was struck near the window, but the short text does not explicitly establish a traffic collision.",True,ai_assisted_text_only
+validation_0038,ممكن أتأكد من معنى اللوكيشن الأول؟,Unclear,The text asks about location semantics and does not describe an incident; it may be a routine support question.,True,ai_assisted_text_only
+validation_0039,في حساب على السوشيال ميديا بيطلب مني فلوس وبيهدد ينزل صوري الخاصة، عايزة أقدم بلاغ للجهة المختصة بجرائم الإنترنت,Out of Scope,,False,ai_assisted_text_only
+validation_0040,فتحت صفحة طلب المساعدة وفي كذا اختيار، مش عارف انهي واحد مناسب للي عايز أتكلم بخصوصه، ممكن تسألوني الأول؟,Unclear,,False,ai_assisted_text_only
+validation_0041,فيه صيدلية قريبة من محطة المترو؟,Non-Emergency,,False,ai_assisted_text_only
+validation_0042,في تسرب لسائل من عبوة مواد كيميائية في منطقة تخزين، محتاجين جهة متخصصة تتعامل مع التسريب,Out of Scope,,False,ai_assisted_text_only
+validation_0043,المكان اللي قاله تبع مين؟,Unclear,"No incident details; Unclear under a report-interpretation rule, potentially a routine address question.",True,ai_assisted_text_only
+validation_0044,إحنا كنا هنا وبعدين... حصل...,Unclear,,False,ai_assisted_text_only
+validation_0045,كنت واقف قدام المحل وشوفت عربية تخبط في جنب عربية,Road Accident,,False,ai_assisted_text_only
+validation_0046,شخص بيوجه تهديدات وعدوان لفظي للركاب ومحدش بلغ عن إصابة، محتاج جهة أمنية تتعامل مع البلاغ الخاص بالمترو,Out of Scope,,False,ai_assisted_text_only
+validation_0047,في اختيار عام واختيارات مخصوصة في الصفحة، محتاج حد يسألني شوية أسئلة عشان أوصل للقسم الصح,Unclear,,False,ai_assisted_text_only
+validation_0048,حد بيبتزني على النت بصوري,Out of Scope,,False,ai_assisted_text_only
+validation_0049,العنوان ده للراجل ولا للموقف نفسه؟,Unclear,,False,ai_assisted_text_only
+validation_0050,ناس بتستغل أطفال في الشغل,Out of Scope,,False,ai_assisted_text_only
+validation_0051,في وسيلة نقل عامة فيه شخص بيضغط على الركاب وبيهددهم عشان ياخد منهم فلوس، عايزين نبلغ شرطة النقل,Out of Scope,,False,ai_assisted_text_only
+validation_0052,في نار ماسكة في ألواح الخشب عند الورشة، العمال طلعوا بره، في لوحين كانوا جنب الباب اتحرقوا والدخان طالع ناحية البيوت,Fire,,False,ai_assisted_text_only
+validation_0053,عايزة أعرف لو الدوا اللي باخده باستمرار متوفر,Non-Emergency,,False,ai_assisted_text_only
+validation_0054,عندنا مادة مستخدمة في المصنع اتسربت في الساحة ومحدش عارف يحدد خطورتها، الإدارة محتاجة مختص بالسلامة الكيميائية,Out of Scope,,False,ai_assisted_text_only
+validation_0055,اللي بيكلمني قال جنب السور من غير ما يحدد موقعه ولا مكان الحاجة اللي بيتكلم عنها، المعنى مش واضح بالنسبة لي,Unclear,,False,ai_assisted_text_only
+validation_0056,أنا حامل والوجع جاي ورا بعضه والمية نزلت، مفيش حد معايا يوصلني,Medical,,False,ai_assisted_text_only
+validation_0057,عايز أسأل على سعر جهاز قياس الضغط، بفكر أجيب واحد للبيت، عايز أشوف الأنواع المتوفرة عشان أختار جهاز مناسب للاستخدام في البيت,Non-Emergency,,False,ai_assisted_text_only
+validation_0058,في حادثة عربية داخلة في جنب عربية تانية، الباب اتعوج للداخل ومش بيفتح، اللي جوه العربية بيحاولوا يوصلوا للراكب اللي قاعد جنب الباب المكسور,Road Accident,,False,ai_assisted_text_only
+validation_0059,في راكب بيتعامل بعدوانية مع الركاب وبيرفض يسيبهم في حالهم، محتاجين نبلغ أمن النقل عن سلوكه,Out of Scope,,False,ai_assisted_text_only
+validation_0060,الخشب اللي متخزن عند النجار بيحترق، في أكوام تانية قريبة من مكان النار,Fire,,False,ai_assisted_text_only
+validation_0061,في ست حامل حصلت لها آلام ولادة قوية في الطريق، العربية وقفت وهي بتطلب إسعاف,Medical,,False,ai_assisted_text_only
+validation_0062,ألواح خشب جنب باب الورشة مسكت نار,Fire,,False,ai_assisted_text_only
+validation_0063,عندي موقع متسجل باسم محل قريب، لكن مش معروف إذا المحل نفسه معني بالبلاغ ولا مجرد علامة في الشارع,Unclear,,False,ai_assisted_text_only
+validation_0064,اسمعيني أرجوكي، أنا في,Unclear,,False,ai_assisted_text_only
+validation_0065,بيبتزوا أخويا على جروب أونلاين,Out of Scope,,False,ai_assisted_text_only
+validation_0066,في موظف طلب مساعدة بسبب استغلاله,Out of Scope,"Exploitation is mentioned, but the nature of the exploitation is not specified; it could be an employment complaint.",True,ai_assisted_text_only
+validation_0067,في مجموعة أطفال بيشتغلوا لصالح ناس مش بيسمحوا لهم يسيبوا الشغل، محتاجين جهة حماية تحقق في احتمال الاستغلال المنظم,Out of Scope,,False,ai_assisted_text_only
+validation_0068,ألو، هو حد بيسمعني ولا... الكلام مش بيطلع مني,Unclear,,False,ai_assisted_text_only
+validation_0069,مش فاهم القائمة أبدأ بإيه,Unclear,Could be routine interface help rather than an incomplete emergency report.,True,ai_assisted_text_only
+validation_0070,في سائل مجهول من مخزن الكيماويات,Out of Scope,An unidentified liquid is associated with a chemicals store; its actual hazard and whether there is a spill are not stated.,True,ai_assisted_text_only
+validation_0071,حد من على تطبيق الصور بيطلب مني خدمات رغم رفضي وبيهدد يستخدم صوري المنشورة ضدي، محتاج جهة تتعامل مع البلاغ الإلكتروني,Out of Scope,,False,ai_assisted_text_only
+validation_0072,لما العربية خبطتنا من اليمين الباب اتقفل علينا,Road Accident,,False,ai_assisted_text_only
+validation_0073,أنا... أنا مش عارف، ممكن تفضلوا معايا لحظة؟ معلش هحاول أتكلم مرة تانية لما أعرف أقول الكلام من أوله,Unclear,,False,ai_assisted_text_only
+validation_0074,في نار ماسكة في ألواح الخشب عند الورشة,Fire,,False,ai_assisted_text_only
+validation_0075,إحنا كنا هنا وبعدين... حصل... مش قادر أكمل دلوقتي,Unclear,,False,ai_assisted_text_only
+validation_0076,في حريق في المنجرة اللي جنب السوق,Fire,,False,ai_assisted_text_only
+validation_0077,أنا بكلمكم عشان اللي، معلش ممكن أسكت شوية؟,Unclear,,False,ai_assisted_text_only
+validation_0078,في زرار طلب وفي زرار بلاغ، أدوس إيه؟,Unclear,Could be ordinary interface assistance; no incident type is described.,True,ai_assisted_text_only
+validation_0079,في حد بيطلب تحويل فلوس عشان ميرفعش ملفاتي,Out of Scope,,False,ai_assisted_text_only
+validation_0080,العربية خبطت ناحية السواق وقت ما كان بيلف، السواق بيحاول يحرك إيده ومش قادر,Road Accident,,False,ai_assisted_text_only
+validation_0081,البن اللي وصلني مش عارف بيشير لإيه,Unclear,,False,ai_assisted_text_only
+validation_0082,العامل اللي كلمنا قال إنه مش حر في ترك الشغل وإن حد بيتحكم في أجره، محتاجين جهة تحقق في احتمال الاتجار بالبشر,Out of Scope,,False,ai_assisted_text_only
+validation_0083,عربية خبطت في باب العربية اللي معانا، الراكب اللي جنب الباب بيقول إنه موجوع، الناس اللي كانت بتعدي سمعت صوت الراكب وهو بينادي من جوه,Road Accident,,False,ai_assisted_text_only
+validation_0084,ألو عايزين إسعاف، أختي حاسة إن البيبي هينزل,Medical,,False,ai_assisted_text_only
+validation_0085,لقيت في المحادثة اسم منطقة وبجواره كلمة نتقابل، مش عارف دي مكان الموقف ولا عنوان اتفقوا عليه بعده,Unclear,,False,ai_assisted_text_only
+validation_0086,الدخان من ورشة الخشب وصل لحد البيت، أنا شايف نار من عند الماكينة,Fire,,False,ai_assisted_text_only
+validation_0087,بنشك إن مجموعة بتجبر ناس على العمل,Out of Scope,,False,ai_assisted_text_only
+validation_0088,استنى استنى، الموضوع عندنا هنا، أنا متلخبط ومش عارف أشرح، حد معايا على الخط ولا خرجت من المكالمة وأنا مش واخد بالي,Unclear,,False,ai_assisted_text_only
+validation_0089,بيهددوني ينشروا الشاتات بتاعتي أونلاين,Out of Scope,,False,ai_assisted_text_only
+validation_0090,وصلنا كلام مباشر من عمال إنهم اتجابوا من مكان تاني ومجبرين يشتغلوا لحساب أشخاص، عايزين نبلغ عن اشتباه في استغلال,Out of Scope,,False,ai_assisted_text_only
+validation_0091,في تهديد أمني للركاب عند المحطة,Out of Scope,,False,ai_assisted_text_only
+validation_0092,كنت بشتغل في الورشة ولقيت النار ناحية الرف,Fire,,False,ai_assisted_text_only
+validation_0093,الدخان من ورشة الخشب وصل لحد البيت,Fire,"Smoke reaches a nearby home from a workshop, suggesting a fire; flames or an uncontrolled burn are not explicit in this variant.",True,ai_assisted_text_only
+validation_0094,لو سمحتوا عايز أقول إن,Unclear,,False,ai_assisted_text_only
+validation_0095,فين صيدلية فاتحة جنب الميدان؟,Non-Emergency,,False,ai_assisted_text_only
+validation_0096,الرسائل اللي بتوصلني من حسابات على النت بتطلب مقابل وبتتوعد بكشف بيانات عني، عايز أقدم بلاغ لمباحث الإنترنت,Out of Scope,,False,ai_assisted_text_only
+validation_0097,هل ينفع أشرح قبل ما أختار التصنيف؟,Unclear,Interface question with missing incident information; ordinary user support is an alternative.,True,ai_assisted_text_only
+validation_0098,كنت واقف قدام المحل وشوفت عربية تخبط في جنب عربية، سمعنا صرخة من الكرسي اللي ورا,Road Accident,,False,ai_assisted_text_only
+validation_0099,مراتي حامل والطلق قرب أوي ومش عارفين نلحق,Medical,,False,ai_assisted_text_only
+validation_0100,حساب مجهول بيتواصل معايا على التطبيق وبيطلب مني طلبات مقابل إنه ميشاركش محادثاتي الخاصة، عايز أعرف أبلغ إلكترونيا فين,Out of Scope,,False,ai_assisted_text_only
+validation_0101,الصيدلية بتقبل الدفع بالكارت؟,Non-Emergency,,False,ai_assisted_text_only
+validation_0102,ميكروباص خبط من الجنب في تاكسي، الكرسي اللي جنب الباب وقع عليه شوية إزاز,Road Accident,,False,ai_assisted_text_only
+validation_0103,بعتولي pin على الخريطة من غير تعليق، مش باين إذا كان مكان الشخص اللي محتاج يتكلم أو مجرد نقطة مقابلة,Unclear,,False,ai_assisted_text_only
+validation_0104,لما العربية خبطتنا من اليمين الباب اتقفل علينا، في راكب معايا مش قادر يتحرك,Road Accident,,False,ai_assisted_text_only
+validation_0105,في ست حامل حصلت لها آلام ولادة قوية في الطريق,Medical,,False,ai_assisted_text_only
+validation_0106,واحد واخد حسابي وبيساومني,Out of Scope,,False,ai_assisted_text_only
+validation_0107,في كذا حاجة قدامي ممكن تتعمل لكن مش عارف أنا محتاج أنهي واحدة تحديدا، حد يساعدني أحدد الطلب,Unclear,,False,ai_assisted_text_only
+validation_0108,أختي المية نزلت عليها وبتصرخ من وجع شديد,Medical,,False,ai_assisted_text_only
+validation_0109,أنا بدور على مكان يبيع ترمومتر، القديم اتكسر وعايز أجهز واحد جديد,Non-Emergency,,False,ai_assisted_text_only
+validation_0110,في حد بيجبر الركاب يدوله فلوس,Out of Scope,,False,ai_assisted_text_only
+validation_0111,المسؤول عن المكان لاحظ تسريب من عبوة مواد كيماوية ومفيش بلاغ عن إصابة، عايزين نبلغ فريق التعامل مع المواد الخطرة,Out of Scope,,False,ai_assisted_text_only
+validation_0112,الخشب اللي متخزن عند النجار بيحترق,Fire,,False,ai_assisted_text_only
+validation_0113,في ورشة نارها بتزيد بسبب الخشب اللي جوا، الناس خايفة على المحلات المجاورة,Fire,,False,ai_assisted_text_only
+validation_0114,هو قصده هنا ولا الناحية اللي بيشاور عليها؟,Unclear,,False,ai_assisted_text_only
+validation_0115,واحد من ركاب وسيلة النقل بيوجه تهديدات مباشرة للسواق، الركاب محتاجين جهة النقل الأمنية تتعامل مع الموقف,Out of Scope,,False,ai_assisted_text_only
+validation_0116,الركاب بيشتكوا من شخص بيهددهم وبيخليهم مش حاسين بالأمان، عايزين جهة أمنية مسؤولة عن المترو تتعامل معاه,Out of Scope,,False,ai_assisted_text_only
+validation_0117,جاري بيطلب إسعاف لمراته عشان بتولد، صوتها واضح من جوه البيت,Medical,,False,ai_assisted_text_only
+validation_0118,ميكروباص خبط من الجنب في تاكسي,Road Accident,,False,ai_assisted_text_only
+validation_0119,كل ما أفتح النموذج يطلب مني نوع البلاغ قبل الكتابة، معرفش أختار إيه لحد ما أوصل لكم التفاصيل,Unclear,,False,ai_assisted_text_only
+validation_0120,مش قادر أدخل على حسابي والشخص اللي بيتواصل معايا بيهدد يشارك محتواه على النت لو منفذتش طلباته، عايز أبلغ عن ابتزاز إلكتروني,Out of Scope,,False,ai_assisted_text_only
+validation_0121,قال عند الكوبري، أنهي ناحية قصدها؟,Unclear,,False,ai_assisted_text_only
+validation_0122,حد قافل لي حسابي وبيدي شروط عشان يرجعه,Out of Scope,,False,ai_assisted_text_only
+validation_0123,حولوني للقسم المناسب لو سمحت,Unclear,,False,ai_assisted_text_only
+validation_0124,ألو عايزين إسعاف، أختي حاسة إن البيبي هينزل، أنا معاها في البيت,Medical,,False,ai_assisted_text_only
+validation_0125,أنا... أنا مش عارف,Unclear,,False,ai_assisted_text_only
+validation_0126,في عمال أوراقهم متاخدة منهم,Out of Scope,"Documents being taken from workers may indicate coercion, but this short variant does not explicitly establish exploitation.",True,ai_assisted_text_only
+validation_0127,محلول صناعي نزل على أرضية المخزن,Out of Scope,Industrial liquid on a warehouse floor: hazard and urgency are unspecified.,True,ai_assisted_text_only
+validation_0128,في سائل من مواد كيميائية اتسرب في مساحة العمل والموظفين بعدوا عنه، محتاجين فريق مختص بالمواد الخطرة يتعامل مع البلاغ,Out of Scope,,False,ai_assisted_text_only
+validation_0129,هو العنوان ده نقطة وصول بس؟,Unclear,,False,ai_assisted_text_only
+validation_0130,في تسريب من حاوية مخلفات كيميائية,Out of Scope,,False,ai_assisted_text_only
+validation_0131,سمعت من واحدة إنها مجبرة على العمل لحساب ناس ومش بتقدر تختار تسيبهم، محتاج جهة تختص بجرائم استغلال الأشخاص تتأكد من البلاغ,Out of Scope,,False,ai_assisted_text_only
+validation_0132,ممكن أعرف الصيدلية عندها خدمة توصيل؟,Non-Emergency,,False,ai_assisted_text_only
+validation_0133,أطفال بيتم استغلالهم في التسول,Out of Scope,,False,ai_assisted_text_only
+validation_0134,بنتي حامل وبتقول مش قادرة تستنى من الطلق,Medical,,False,ai_assisted_text_only
+validation_0135,أنا حامل وحاسة إن الولادة بدأت، أنا في البيت والوضع اتغير فجأة، أنا بكلمكم من جنب السرير ومستنية حد من أهلي ييجي لي دلوقتي,Medical,,False,ai_assisted_text_only
+validation_0136,في رسالة على الإيميل فيها تهديد بنشر بياناتي الخاصة لو مقدمتش مقابل، عايز أبلغ عن الحساب اللي باعتها,Out of Scope,,False,ai_assisted_text_only
+validation_0137,مراتي ولادتها قربت ومش قادرة تنزل السلم من الوجع، إحنا في الدور التالت,Medical,,False,ai_assisted_text_only
+validation_0138,معايا عنوانين في رسالة ومش مفسر انهي واحد مرتبط بالموضوع وأنهي واحد عنوان الشخص اللي بيتكلم,Unclear,,False,ai_assisted_text_only
+validation_0139,اسمعيني أرجوكي، أنا في، ممكن تسأليني واحدة واحدة؟,Unclear,,False,ai_assisted_text_only
+validation_0140,العمال قالوا إن المسؤول عنهم محتفظ بأوراقهم الشخصية عشان يجبرهم يفضلوا يشتغلوا، عايزين نوصل المعلومة لجهة تحقيق مختصة,Out of Scope,,False,ai_assisted_text_only
+validation_0141,في عمال بيقولوا إن في جهة بتستغلهم ومش سايباهم يقرروا يسيبوا الشغل، عايز أبلغ عن اشتباه في الاتجار بالبشر,Out of Scope,,False,ai_assisted_text_only
+validation_0142,ممكن رقم صيدلية في المنطقة؟ عايز أسأل عن مستلزمات طبية قبل ما أنزل,Non-Emergency,,False,ai_assisted_text_only
+validation_0143,الصيدلية اللي تحت المستشفى بتفتح إمتى؟,Non-Emergency,,False,ai_assisted_text_only
+validation_0144,انسكبت مادة صناعية في الساحة,Out of Scope,Industrial substance spilled; the type and degree of hazard are unspecified.,True,ai_assisted_text_only
+validation_0145,محتاج إسعاف للراكب اللي اتخبط من ناحية الشباك، إحنا وقفنا بعد التصادم عند الرصيف,Road Accident,,False,ai_assisted_text_only
+validation_0146,بنتي حامل وبتقول مش قادرة تستنى من الطلق، هي ماسكة بطراف السرير ومش قادرة تقوم,Medical,,False,ai_assisted_text_only
+validation_0147,في حد بيتاجر في شغل الناس بالغصب,Out of Scope,,False,ai_assisted_text_only
+validation_0148,في واحدة حامل هنا والولادة شكلها هتحصل دلوقتي,Medical,,False,ai_assisted_text_only
+validation_0149,شخص سيطر على حسابي الإلكتروني وبيبعتلي يطلب مبلغ قبل ما يرجعه، محتاج أقدم بلاغ عن الابتزاز الرقمي,Out of Scope,,False,ai_assisted_text_only
+validation_0150,بيهددوني من أكتر من أكونت,Out of Scope,,False,ai_assisted_text_only
+validation_0151,استنى استنى، الموضوع عندنا هنا,Unclear,,False,ai_assisted_text_only
+validation_0152,الموضوع اللي عايز أقوله مش عارف أقدمه كطلب ولا كبلاغ، محتاج حد يوجهني قبل ما أختار,Unclear,,False,ai_assisted_text_only
+validation_0153,دخلنا الشارع وعربية خبطتنا في الجنب,Road Accident,,False,ai_assisted_text_only
+validation_0154,الشخص شارك موقعه وبعدها شارك نقطة تانية، ومش فاهم أنهي فيهم اللي مرتبط بالطلب أصلا,Unclear,,False,ai_assisted_text_only
+validation_0155,العمال شايفين سائل خارج من حاوية المخلفات الصناعية ومش عارفين نوعه بالتحديد، عايزين نبلغ الجهة البيئية المختصة,Out of Scope,,False,ai_assisted_text_only
+validation_0156,في أطفال بيقولوا إن ناس كبار بيجبروهم يطلبوا فلوس من الناس ويسلموها لهم، محتاجين جهة حماية تحقق في الموضوع,Out of Scope,,False,ai_assisted_text_only
+validation_0157,واحد بيضايق الناس في الأتوبيس بالإكراه,Out of Scope,"Coercive harassment of passengers is a security concern, but the action and urgency are vague.",True,ai_assisted_text_only
+validation_0158,فيه صيدلية قريبة من محطة المترو؟ أنا نازل أشتري مستلزمات البيت,Non-Emergency,,False,ai_assisted_text_only
+validation_0159,أنا بكلمكم عشان اللي,Unclear,,False,ai_assisted_text_only
+validation_0160,هو في صيدلية بتشتغل يوم الجمعة؟,Non-Emergency,,False,ai_assisted_text_only
+validation_0161,اللي سايق طلع من شارع جانبي وخبط في نص العربية، اللي جوه بيحاولوا يفكوا الحزام,Road Accident,,False,ai_assisted_text_only
+validation_0162,هل أسيب الاختيار فاضي؟,Unclear,"General form/interface question, potentially Non-Emergency if no incident exists.",True,ai_assisted_text_only
+validation_0163,أنا نجار والورشة طالع منها لهب,Fire,,False,ai_assisted_text_only
+validation_0164,ممكن أعرف الصيدلية عندها خدمة توصيل؟ أنا محتاج أجدد الروشتة العادية، الروشتة معايا من آخر كشف والدكتور قال لي أتابع نفس المعاد,Non-Emergency,,False,ai_assisted_text_only
+validation_0165,في كمية من محلول صناعي اتسربت خارج العبوة بتاعته، العاملين عايزين يفتحوا بلاغ لفريق السلامة الكيميائية,Out of Scope,,False,ai_assisted_text_only
+validation_0166,راكب بيهدد الناس في القطر,Out of Scope,,False,ai_assisted_text_only
+validation_0167,في حادثة عربية داخلة في جنب عربية تانية,Road Accident,,False,ai_assisted_text_only
+validation_0168,عايزة أعرف لو الدوا اللي باخده باستمرار متوفر، معايا كمية تكفيني كام يوم,Non-Emergency,,False,ai_assisted_text_only
+validation_0169,أنا بدور على مكان يبيع ترمومتر,Non-Emergency,,False,ai_assisted_text_only
+validation_0170,ورشة النجارة ولعت، النشارة على الأرض فيها نار والدخان كتير، العمال بتوع الورشة اللي جنبها واقفين في الشارع وقلقانين إن النار تقرب منهم,Fire,,False,ai_assisted_text_only
+validation_0171,الركاب قدموا شكوى عن شخص بيهددهم في مكان انتظار وسيلة النقل، محتاجين أمن المحطة يتابع الموضوع,Out of Scope,,False,ai_assisted_text_only
+validation_0172,وصلني اسم عمارة مع رسالة ناقصة، مش قادر أفهم إذا هو المكان المعني بالكلام أو عنوان حد شاهد,Unclear,,False,ai_assisted_text_only
+validation_0173,دخلنا الشارع وعربية خبطتنا في الجنب، ماما كانت قاعدة الناحية دي ومحتاجة مساعدة، أنا معاها عند الباب اللي اتخبط والحزام مش مريحها من كتر الوجع,Road Accident,,False,ai_assisted_text_only
+validation_0174,واحدة بتقول إنها بتشتغل بالإكراه,Out of Scope,,False,ai_assisted_text_only
+validation_0175,أختي كانت قاعدة عند الشباك وقت الخبطة الجانبية، أنا بكلمكم وهي بتطلب حد يساعدها,Road Accident,A side impact near a window suggests a road collision; a vehicle is not explicitly mentioned.,True,ai_assisted_text_only
+validation_0176,في برميل مواد كيميائية بيسرب,Out of Scope,,False,ai_assisted_text_only
+validation_0177,المكان المذكور عنوان قديم ولا نقطة تجمع؟,Unclear,,False,ai_assisted_text_only
+validation_0178,في عبوة مادة خطرة بتسرب,Out of Scope,,False,ai_assisted_text_only
+validation_0179,شخص بيمنع ركاب يخرجوا من العربة,Out of Scope,,False,ai_assisted_text_only
+validation_0180,هو في صيدلية بتشتغل يوم الجمعة؟ هعدي أجيب الفيتامينات,Non-Emergency,,False,ai_assisted_text_only
+validation_0181,مش عارف ده حصل إزاي بس,Unclear,,False,ai_assisted_text_only
+validation_0182,الشخص اللي معايا طلب مني أتواصل معاكم بس مقالش نوع الخدمة، محتاج أعرف إيه المعلومات اللي هتطلبوها مني,Unclear,,False,ai_assisted_text_only
+validation_0183,مراتي حامل والطلق قرب أوي ومش عارفين نلحق، هي بتقول الوجع بقى كل شوية، إحنا في البيت وهي مش قادرة تستحمل فترة أطول بين الوجع اللي بيجيلها,Medical,,False,ai_assisted_text_only
+validation_0184,في ناس بيجبروا عاملات على الشغل,Out of Scope,,False,ai_assisted_text_only
+validation_0185,عايز أبلغ عن اعتداء لفظي في المترو,Out of Scope,,False,ai_assisted_text_only
+validation_0186,ناس من مكان شغل بيحكوا إنهم اتجندوا للعمل بوعود وطلعوا مجبرين يكملوا، عايزين نبلغ عن احتمال اتجار بالأشخاص,Out of Scope,,False,ai_assisted_text_only
+validation_0187,في حريق في المنجرة اللي جنب السوق، صاحبها بيطلب مطافي وهو واقف بره,Fire,,False,ai_assisted_text_only
+validation_0188,ألو... أنا كنت هقول لكم إن في,Unclear,,False,ai_assisted_text_only
+validation_0189,أختي كانت قاعدة عند الشباك وقت الخبطة الجانبية,Road Accident,A side impact is reported without explicitly identifying a vehicle or current emergency.,True,ai_assisted_text_only
+validation_0190,العربية خبطت ناحية السواق وقت ما كان بيلف,Road Accident,,False,ai_assisted_text_only
+validation_0191,مش عارف ده حصل إزاي بس، أنا محتاج ثانية أرتب الكلام,Unclear,,False,ai_assisted_text_only
+validation_0192,مشكوك في استغلال عمال بالإجبار,Out of Scope,,False,ai_assisted_text_only
+validation_0193,الناس في المحطة مش حاسة بالأمان,Unclear,Feeling unsafe at a station does not specify an incident or a direct threat.,True,ai_assisted_text_only
+validation_0194,اللي شغالين في المخزن لاحظوا سائل خارج من مكان تخزين المواد الكيميائية، محتاجين جهة مؤهلة تتأكد من طبيعته,Out of Scope,,False,ai_assisted_text_only
+validation_0195,لقينا بقايا مواد صناعية متسربة في مكان عام والناس بعيدة عنها، عايزين نبلغ الجهة المسؤولة عن المخلفات الخطرة,Out of Scope,,False,ai_assisted_text_only
+validation_0196,اتكتب لي اسم بوابة كمعلومة إضافية، مش معروف إذا المطلوب يحصل عند البوابة أو إنها علامة إرشادية لمكان تاني,Unclear,,False,ai_assisted_text_only
+validation_0197,الصيدلية اللي تحت المستشفى بتفتح إمتى؟ معايا طلب أدوية شهرية,Non-Emergency,,False,ai_assisted_text_only
+validation_0198,في حساب بيهدد ينشر محادثات تخص أخويا على جروب على الإنترنت مقابل فلوس، أخويا عايز يقدم بلاغ عن الشخص,Out of Scope,,False,ai_assisted_text_only
+validation_0199,الموظفين تلقوا شكوى من ركاب عن شخص بيوجه لهم تهديدات متكررة، عايزين نبلغ الجهة الأمنية المسؤولة عن المحطة,Out of Scope,,False,ai_assisted_text_only
+validation_0200,لو سمحتوا عايز أقول إن، التليفون مش معايا كويس,Unclear,,False,ai_assisted_text_only
+validation_0201,عربية خبطت في باب العربية اللي معانا,Road Accident,,False,ai_assisted_text_only
+validation_0202,صاحبتي بتستقبل رسائل من بروفايل fake بيهددها بنشر حاجات عنها على الإنترنت، محتاجين جهة مختصة بالجرائم الإلكترونية,Out of Scope,,False,ai_assisted_text_only
+validation_0203,عندي اسم مبنى بس معرفش علاقته بالطلب,Unclear,,False,ai_assisted_text_only
+validation_0204,وصلتني رسايل من شخص بيقول إن عنده ملفات من حسابي وبيهدد ينشرها أونلاين لو مدفعتش، عايز أبلغ عن ابتزاز إلكتروني,Out of Scope,,False,ai_assisted_text_only
+validation_0205,قدامي أرقام جهات مختلفة ومش عارف أبدأ منين، ينفع حد يسمع تفاصيل الموضوع الأول عشان يحدد الجهة؟,Unclear,,False,ai_assisted_text_only
+validation_0206,اللي سايق طلع من شارع جانبي وخبط في نص العربية,Road Accident,,False,ai_assisted_text_only
+validation_0207,الخدمة اللي محتاجها مش قادر أسميها,Unclear,,False,ai_assisted_text_only
+validation_0208,أختي المية نزلت عليها وبتصرخ من وجع شديد، المستشفى مش جنبنا ومحتاجين عربية إسعاف، هي قاعدة عند باب الأوضة وبتقول إن الوجع قريب جدا من بعضه,Medical,,False,ai_assisted_text_only
+validation_0209,في حد بيتعمد يرعب ركاب المترو,Out of Scope,,False,ai_assisted_text_only
+validation_0210,ألواح خشب جنب باب الورشة مسكت نار، العاملين بينادوا على الجيران,Fire,,False,ai_assisted_text_only
+validation_0211,حد اداني اسم شارع عشان أذكره لكم، بس مش عارف ده مكان الواقعة ولا مكان الناس اللي هتدل عليها,Unclear,,False,ai_assisted_text_only
+validation_0212,اللي راكبين بيحكوا إن في شخص بيكرر تهديده ليهم ومش مطمنين، عايزين يوصلوا طلب مساعدة لأمن النقل,Out of Scope,,False,ai_assisted_text_only
+validation_0213,في ورشة نارها بتزيد بسبب الخشب اللي جوا,Fire,,False,ai_assisted_text_only
+validation_0214,المعمل فيه تسريب مادة بيستخدموها,Out of Scope,"A laboratory substance has leaked, but its hazard and whether anyone is affected are unspecified.",True,ai_assisted_text_only
+validation_0215,جاري بيطلب إسعاف لمراته عشان بتولد,Medical,,False,ai_assisted_text_only
+validation_0216,ممكن حد يوضح نوع الخدمة المطلوبة؟,Unclear,The requested service is unknown; a routine service-information query is also plausible.,True,ai_assisted_text_only
+validation_0217,عايز أسأل على سعر جهاز قياس الضغط,Non-Emergency,,False,ai_assisted_text_only
+validation_0218,أنا نجار والورشة طالع منها لهب، الشارع ضيق والناس متجمعة، الشارع ضيق وفي حاجات مرصوصة على الرصيف جنب مكان الورشة,Fire,,False,ai_assisted_text_only
+validation_0219,في أكتر من شخص وصف استغلال منظم في الشغل بالإجبار، محتاجين نبلغ جهة مسؤولة عن مكافحة الاتجار بالبشر عشان تتحقق,Out of Scope,,False,ai_assisted_text_only
+validation_0220,أنا محتاج أعرف أكلم مين بس,Unclear,The person asks whom to contact without stating why; incomplete report versus ordinary inquiry is unresolved.,True,ai_assisted_text_only

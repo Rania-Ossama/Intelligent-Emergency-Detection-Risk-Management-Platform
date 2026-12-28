@@ -1,0 +1,261 @@
+﻿review_id,text_id,classification_label,final_split
+test_0001,M_19_09_a,Medical,test
+test_0002,M_19_04_a,Medical,test
+test_0003,R_30_08_b,Road Accident,test
+test_0004,M_04_08_a,Medical,test
+test_0005,U_09_07_b,Unclear,test
+test_0006,M_04_01_b,Medical,test
+test_0007,N_02_03_b,Non-Emergency,test
+test_0008,M_19_04_b,Medical,test
+test_0009,F_14_03_a,Fire,test
+test_0010,N_02_10_b,Non-Emergency,test
+test_0011,U_09_10_a,Unclear,test
+test_0012,N_02_05_a,Non-Emergency,test
+test_0013,M_19_02_b,Medical,test
+test_0014,R_29_01_b,Road Accident,test
+test_0015,R_30_03_a,Road Accident,test
+test_0016,R_29_04_b,Road Accident,test
+test_0017,M_19_08_b,Medical,test
+test_0018,U_15_01_a,Out of Scope,test
+test_0019,M_09_04_a,Medical,test
+test_0020,M_04_06_a,Medical,test
+test_0021,F_14_02_b,Fire,test
+test_0022,F_13_04_a,Fire,test
+test_0023,R_19_01_a,Road Accident,test
+test_0024,N_08_10_b,Non-Emergency,test
+test_0025,M_04_10_a,Medical,test
+test_0026,M_04_01_a,Medical,test
+test_0027,F_23_09_b,Fire,test
+test_0028,F_23_05_a,Fire,test
+test_0029,R_30_07_a,Road Accident,test
+test_0030,R_30_10_b,Road Accident,test
+test_0031,M_04_10_b,Medical,test
+test_0032,F_23_06_a,Fire,test
+test_0033,R_30_05_b,Road Accident,test
+test_0034,F_13_05_a,Fire,test
+test_0035,U_09_08_a,Unclear,test
+test_0036,R_19_08_b,Road Accident,test
+test_0037,R_29_08_a,Road Accident,test
+test_0038,M_04_02_a,Medical,test
+test_0039,N_08_10_a,Non-Emergency,test
+test_0040,U_15_06_a,Out of Scope,test
+test_0041,M_09_06_a,Medical,test
+test_0042,M_19_05_b,Medical,test
+test_0043,N_08_04_a,Non-Emergency,test
+test_0044,U_09_05_b,Unclear,test
+test_0045,R_19_04_a,Road Accident,test
+test_0046,F_14_06_b,Fire,test
+test_0047,U_09_06_a,Unclear,test
+test_0048,F_14_04_a,Fire,test
+test_0049,N_08_01_a,Non-Emergency,test
+test_0050,F_14_08_a,Fire,test
+test_0051,N_08_08_a,Non-Emergency,test
+test_0052,R_29_06_a,Road Accident,test
+test_0053,F_13_07_a,Fire,test
+test_0054,R_30_06_a,Road Accident,test
+test_0055,M_19_03_a,Medical,test
+test_0056,U_15_04_a,Out of Scope,test
+test_0057,F_13_07_b,Fire,test
+test_0058,U_09_09_b,Unclear,test
+test_0059,N_02_09_a,Non-Emergency,test
+test_0060,F_13_02_a,Fire,test
+test_0061,N_02_04_a,Non-Emergency,test
+test_0062,U_15_09_b,Out of Scope,test
+test_0063,U_09_06_b,Unclear,test
+test_0064,R_30_02_a,Road Accident,test
+test_0065,F_13_08_a,Fire,test
+test_0066,U_15_02_a,Out of Scope,test
+test_0067,M_04_03_a,Medical,test
+test_0068,R_30_07_b,Road Accident,test
+test_0069,F_23_05_b,Fire,test
+test_0070,R_19_03_a,Road Accident,test
+test_0071,M_09_05_b,Medical,test
+test_0072,R_30_09_a,Road Accident,test
+test_0073,F_14_04_b,Fire,test
+test_0074,F_14_03_b,Fire,test
+test_0075,F_23_10_b,Fire,test
+test_0076,F_23_02_a,Fire,test
+test_0077,N_08_05_b,Non-Emergency,test
+test_0078,R_29_01_a,Road Accident,test
+test_0079,M_09_06_b,Medical,test
+test_0080,F_13_08_b,Fire,test
+test_0081,F_13_02_b,Fire,test
+test_0082,M_04_04_b,Medical,test
+test_0083,F_14_02_a,Fire,test
+test_0084,U_15_04_b,Out of Scope,test
+test_0085,N_02_10_a,Non-Emergency,test
+test_0086,R_19_05_b,Road Accident,test
+test_0087,F_13_05_b,Fire,test
+test_0088,N_02_07_b,Non-Emergency,test
+test_0089,R_29_10_a,Road Accident,test
+test_0090,M_09_02_a,Medical,test
+test_0091,U_15_10_a,Out of Scope,test
+test_0092,U_15_05_a,Out of Scope,test
+test_0093,F_14_08_b,Fire,test
+test_0094,R_19_02_a,Road Accident,test
+test_0095,M_19_09_b,Medical,test
+test_0096,F_13_09_a,Fire,test
+test_0097,F_13_03_a,Fire,test
+test_0098,N_08_07_b,Non-Emergency,test
+test_0099,M_09_07_b,Medical,test
+test_0100,U_09_02_a,Unclear,test
+test_0101,U_15_02_b,Out of Scope,test
+test_0102,N_08_03_b,Non-Emergency,test
+test_0103,R_19_09_a,Road Accident,test
+test_0104,F_13_10_b,Fire,test
+test_0105,M_09_10_b,Medical,test
+test_0106,R_30_08_a,Road Accident,test
+test_0107,F_13_06_b,Fire,test
+test_0108,F_23_06_b,Fire,test
+test_0109,F_23_08_a,Fire,test
+test_0110,U_15_06_b,Out of Scope,test
+test_0111,R_30_09_b,Road Accident,test
+test_0112,N_08_02_a,Non-Emergency,test
+test_0113,R_30_04_b,Road Accident,test
+test_0114,R_30_03_b,Road Accident,test
+test_0115,R_29_10_b,Road Accident,test
+test_0116,F_14_09_b,Fire,test
+test_0117,R_19_02_b,Road Accident,test
+test_0118,U_09_09_a,Unclear,test
+test_0119,R_19_09_b,Road Accident,test
+test_0120,F_23_04_b,Fire,test
+test_0121,F_23_01_a,Fire,test
+test_0122,R_30_01_a,Road Accident,test
+test_0123,U_15_01_b,Out of Scope,test
+test_0124,N_02_02_a,Non-Emergency,test
+test_0125,M_19_01_b,Medical,test
+test_0126,F_23_08_b,Fire,test
+test_0127,M_04_05_b,Medical,test
+test_0128,U_09_02_b,Unclear,test
+test_0129,M_19_03_b,Medical,test
+test_0130,R_29_08_b,Road Accident,test
+test_0131,F_14_01_a,Fire,test
+test_0132,M_04_06_b,Medical,test
+test_0133,M_19_01_a,Medical,test
+test_0134,N_02_08_a,Non-Emergency,test
+test_0135,N_08_07_a,Non-Emergency,test
+test_0136,N_02_04_b,Non-Emergency,test
+test_0137,R_19_01_b,Road Accident,test
+test_0138,R_30_04_a,Road Accident,test
+test_0139,N_08_09_a,Non-Emergency,test
+test_0140,F_23_03_a,Fire,test
+test_0141,U_15_03_a,Out of Scope,test
+test_0142,R_30_02_b,Road Accident,test
+test_0143,U_15_08_b,Out of Scope,test
+test_0144,N_02_07_a,Non-Emergency,test
+test_0145,U_15_07_b,Out of Scope,test
+test_0146,N_08_04_b,Non-Emergency,test
+test_0147,M_09_05_a,Medical,test
+test_0148,R_29_07_b,Road Accident,test
+test_0149,U_09_03_b,Unclear,test
+test_0150,M_09_01_a,Medical,test
+test_0151,N_08_06_a,Non-Emergency,test
+test_0152,U_09_08_b,Unclear,test
+test_0153,R_30_10_a,Road Accident,test
+test_0154,U_09_04_a,Unclear,test
+test_0155,R_19_04_b,Road Accident,test
+test_0156,M_19_05_a,Medical,test
+test_0157,R_30_06_b,Road Accident,test
+test_0158,F_13_10_a,Fire,test
+test_0159,N_02_01_a,Non-Emergency,test
+test_0160,U_09_10_b,Unclear,test
+test_0161,F_23_09_a,Fire,test
+test_0162,M_19_06_a,Medical,test
+test_0163,N_08_02_b,Non-Emergency,test
+test_0164,F_13_06_a,Fire,test
+test_0165,F_23_02_b,Fire,test
+test_0166,F_14_10_b,Fire,test
+test_0167,R_19_03_b,Road Accident,test
+test_0168,F_14_06_a,Fire,test
+test_0169,R_19_07_b,Road Accident,test
+test_0170,M_09_08_b,Medical,test
+test_0171,N_02_09_b,Non-Emergency,test
+test_0172,F_14_07_b,Fire,test
+test_0173,N_08_05_a,Non-Emergency,test
+test_0174,U_09_07_a,Unclear,test
+test_0175,N_02_05_b,Non-Emergency,test
+test_0176,N_02_03_a,Non-Emergency,test
+test_0177,M_04_09_b,Medical,test
+test_0178,M_09_08_a,Medical,test
+test_0179,R_29_07_a,Road Accident,test
+test_0180,U_15_05_b,Out of Scope,test
+test_0181,F_14_10_a,Fire,test
+test_0182,R_29_09_a,Road Accident,test
+test_0183,U_09_03_a,Unclear,test
+test_0184,F_23_01_b,Fire,test
+test_0185,R_30_05_a,Road Accident,test
+test_0186,M_19_10_a,Medical,test
+test_0187,R_29_05_a,Road Accident,test
+test_0188,M_19_02_a,Medical,test
+test_0189,N_08_06_b,Non-Emergency,test
+test_0190,R_29_09_b,Road Accident,test
+test_0191,R_30_01_b,Road Accident,test
+test_0192,N_02_02_b,Non-Emergency,test
+test_0193,F_13_01_a,Fire,test
+test_0194,U_09_01_a,Unclear,test
+test_0195,M_19_06_b,Medical,test
+test_0196,M_04_05_a,Medical,test
+test_0197,M_04_08_b,Medical,test
+test_0198,F_14_01_b,Fire,test
+test_0199,R_29_03_b,Road Accident,test
+test_0200,M_09_07_a,Medical,test
+test_0201,N_02_06_a,Non-Emergency,test
+test_0202,U_09_04_b,Unclear,test
+test_0203,U_15_03_b,Out of Scope,test
+test_0204,M_04_07_a,Medical,test
+test_0205,M_19_07_b,Medical,test
+test_0206,U_09_05_a,Unclear,test
+test_0207,F_14_07_a,Fire,test
+test_0208,R_19_05_a,Road Accident,test
+test_0209,R_29_06_b,Road Accident,test
+test_0210,N_08_08_b,Non-Emergency,test
+test_0211,F_23_03_b,Fire,test
+test_0212,U_09_01_b,Unclear,test
+test_0213,R_29_02_a,Road Accident,test
+test_0214,R_19_06_b,Road Accident,test
+test_0215,M_19_10_b,Medical,test
+test_0216,F_23_07_a,Fire,test
+test_0217,F_14_09_a,Fire,test
+test_0218,M_19_08_a,Medical,test
+test_0219,U_15_07_a,Out of Scope,test
+test_0220,U_15_08_a,Out of Scope,test
+test_0221,F_13_01_b,Fire,test
+test_0222,M_09_04_b,Medical,test
+test_0223,M_09_03_a,Medical,test
+test_0224,R_29_05_b,Road Accident,test
+test_0225,F_13_09_b,Fire,test
+test_0226,M_04_09_a,Medical,test
+test_0227,R_19_07_a,Road Accident,test
+test_0228,F_23_07_b,Fire,test
+test_0229,N_08_03_a,Non-Emergency,test
+test_0230,R_29_03_a,Road Accident,test
+test_0231,R_19_10_a,Road Accident,test
+test_0232,U_15_09_a,Out of Scope,test
+test_0233,M_09_10_a,Medical,test
+test_0234,U_15_10_b,Out of Scope,test
+test_0235,M_04_04_a,Medical,test
+test_0236,F_13_04_b,Fire,test
+test_0237,M_09_09_b,Medical,test
+test_0238,F_13_03_b,Fire,test
+test_0239,N_08_09_b,Non-Emergency,test
+test_0240,N_02_08_b,Non-Emergency,test
+test_0241,R_19_06_a,Road Accident,test
+test_0242,F_14_05_a,Fire,test
+test_0243,R_29_04_a,Road Accident,test
+test_0244,M_04_03_b,Medical,test
+test_0245,F_23_04_a,Fire,test
+test_0246,M_09_01_b,Medical,test
+test_0247,M_09_03_b,Medical,test
+test_0248,F_14_05_b,Fire,test
+test_0249,R_29_02_b,Road Accident,test
+test_0250,N_08_01_b,Non-Emergency,test
+test_0251,M_19_07_a,Medical,test
+test_0252,N_02_06_b,Non-Emergency,test
+test_0253,M_09_02_b,Medical,test
+test_0254,R_19_08_a,Road Accident,test
+test_0255,N_02_01_b,Non-Emergency,test
+test_0256,M_04_07_b,Medical,test
+test_0257,M_04_02_b,Medical,test
+test_0258,R_19_10_b,Road Accident,test
+test_0259,M_09_09_a,Medical,test
+test_0260,F_23_10_a,Fire,test

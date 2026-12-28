@@ -1,0 +1,115 @@
+﻿review_id,text,reviewer_label,notes,needs_human_review,review_method
+train_0001,العربية اللي قدامي فرملت وخبطنا فيها وبعدها اتخبطنا من ورا,Road Accident,,False,ai_assisted_text_only
+train_0002,المصنع طالع منه دخان تقيل من السقف، الحارس بيقول إن فيه حريق جوه,Fire,,False,ai_assisted_text_only
+train_0003,ماما رجعت دم كتير وبقت دايخة، هي قاعدة على الكنبة ومش بترد كويس، أنا شفت الدم قدام عيني ولقيت وش ماما بقى لونه مختلف من التعب,Medical,,False,ai_assisted_text_only
+train_0004,العاملين شافوا عقرب في المخزن وخرجوا منه، عايزين جهة مكافحة مختصة تتأكد من الوضع,Out of Scope,,False,ai_assisted_text_only
+train_0005,في حريق في حتة ضيقة جوه السوق، البيع وقف والناس بتحاول تخرج,Fire,,False,ai_assisted_text_only
+train_0006,ماما اتخبطت بالعربية من شوية ورجعت البيت لكن بقت بترجع ومش مركزة، أنا قاعدة جنبها، ماما رجعت من الحادثة وكانت فاكرة إنها كويسة ودلوقتي مش بترد كويس,Medical,Post-collision symptoms are the current concern; Medical is suggested because the person has returned home. Road Accident is also defensible under a cause-first rule.,True,ai_assisted_text_only
+train_0007,خزان الميه بيفيض في المبنى,Out of Scope,"Overflow is an infrastructure concern, but a routine maintenance request is also plausible; no specific danger is described.",True,ai_assisted_text_only
+train_0008,أختي مش حرة تسيب المكان,Out of Scope,Possible coercive detention; the short text does not state why she cannot leave.,True,ai_assisted_text_only
+train_0009,هو عشان أعمل كشف طبي للشغل أروح فين؟,Non-Emergency,,False,ai_assisted_text_only
+train_0010,حريقة في أوضة الورق عندنا,Fire,,False,ai_assisted_text_only
+train_0011,الرسالة فيها كلمة بغرق، والكلام اللي بعدها مش مفهوم، مش عارف ده وصف مجازي لمشكلة ولا قصده حاجة فعلية,Unclear,,False,ai_assisted_text_only
+train_0012,الشاب كان بيغرق وخرج من المية ونفسه ضعيف,Medical,,False,ai_assisted_text_only
+train_0013,أتوبيس نقل عام اتخبط جنب الكوبري,Road Accident,,False,ai_assisted_text_only
+train_0014,في تسريب غاز على ما السكان بيقولوا ومفيش نار، أنا عند الشارع وعايز أبلغ,Out of Scope,,False,ai_assisted_text_only
+train_0015,أنا نازل الفندق وسمعت إن في نار في أوضة جنبنا,Fire,Second-hand report of a specific fire; confirm whether the source is reporting a current event.,True,ai_assisted_text_only
+train_0016,ريحة حريق وبعدها شفنا النار من اوضة النوم,Fire,,False,ai_assisted_text_only
+train_0017,في انسداد عند خط الصرف الرئيسي,Out of Scope,,False,ai_assisted_text_only
+train_0018,أنا مريض سكر وتعبان أوي، نظري مش واضح,Medical,,False,ai_assisted_text_only
+train_0019,السواق لف فجأة وخبط في سور,Road Accident,,False,ai_assisted_text_only
+train_0020,في الفيديو التعليمي العربية بتخبط في الحاجز,Non-Emergency,,False,ai_assisted_text_only
+train_0021,بالله عليكم حد يرد عليا,Unclear,,False,ai_assisted_text_only
+train_0022,عربية خبطت حد واقف عند عربية عطلانة، هو بيحاول يكلمنا بس متلخبط,Road Accident,,False,ai_assisted_text_only
+train_0023,النار مسكت في ستارة البلكونة، الدخان طالع للشبابيك اللي فوق، صاحب الشقة خرج ينادي علينا والنار لسه بتتحرك ناحية البلكونة,Fire,,False,ai_assisted_text_only
+train_0024,زميلتي كانت بتتحرك عادي وفجأة أزمة الصدر زادت عليها,Medical,,False,ai_assisted_text_only
+train_0025,لقينا حد جوا المخزن المملوك لنا من غير تصريح للدخول، الإدارة محتاجة تقدم بلاغ عن التعدي,Out of Scope,,False,ai_assisted_text_only
+train_0026,محتاج أبلغ عن واحد أخد موبايلي ومشي,Out of Scope,,False,ai_assisted_text_only
+train_0027,في ست بتنده على جوزها وتقول له اتصل بحد,Unclear,,False,ai_assisted_text_only
+train_0028,عربية النقل اتصدمت وبعدها حصل حريق في الكابينة,Road Accident,Both a collision and a subsequent active fire are present. Road Accident is the initiating incident; Fire is a secondary label. Confirm the primary-event policy.,True,ai_assisted_text_only
+train_0029,الولد خرج من شقة الحريق بعد الإطفاء ونفسه مش كويس,Medical,The fire has already been extinguished; current breathing difficulty is the primary concern. A cause-first rule could retain Fire.,True,ai_assisted_text_only
+train_0030,إحنا عند بوابة العمارة اللي على الناصية,Unclear,,False,ai_assisted_text_only
+train_0031,النقل دخل تحت كوبري واتخبط في حاجة ووقف جامد,Road Accident,,False,ai_assisted_text_only
+train_0032,الفرن عنده نار في الجزء اللي ورا، الدخان داخل عند المحلات اللي جنبه,Fire,Flames at an oven plus smoke spreading to adjacent shops suggest uncontrolled fire; ordinary oven operation is not explicitly excluded.,True,ai_assisted_text_only
+train_0033,في واحد شرق بالأكل في المطعم,Medical,,False,ai_assisted_text_only
+train_0034,حد بيسمعني من الناحية التانية؟ الكلام بيتقطع وكل شوية المكالمة تسكت,Unclear,,False,ai_assisted_text_only
+train_0035,في نار في المزرعة عند أكوام التبن,Fire,,False,ai_assisted_text_only
+train_0036,في عامل استنشق مادة في الشغل ووقع، زمايله خرجوا معاه من المكان,Medical,,False,ai_assisted_text_only
+train_0037,الناس اللي عند المكان بتقول إن فيه شاهد على أخذ طفل بالقوة من أسرته، محتاجين نوصل بلاغ للشرطة,Out of Scope,,False,ai_assisted_text_only
+train_0038,سألنا الموجودين في المكان إذا كانت الحقيبة تخص حد فيهم ومحدش عرفها، محتاجين نبلغ المسؤولين للتحقق,Out of Scope,,False,ai_assisted_text_only
+train_0039,بنتي وقعت على إزاز وإيدها بتنزل دم كتير,Medical,,False,ai_assisted_text_only
+train_0040,أنا حاسة بخفقان جامد ووجع ودوخة,Medical,,False,ai_assisted_text_only
+train_0041,ألو المطافي، في نار من مطبخ المطعم,Fire,,False,ai_assisted_text_only
+train_0042,المشهد اللي فيه الدخان معمول بالمؤثرات,Non-Emergency,,False,ai_assisted_text_only
+train_0043,حد بعتلي تهديد واضح ومش حاسس بالأمان، معايا مضمون الكلام عشان أبلغ عن الشخص للشرطة,Out of Scope,,False,ai_assisted_text_only
+train_0044,شاب رجله شكلها اتغير بعد ما وقع ومش قادر يقف,Medical,,False,ai_assisted_text_only
+train_0045,في طفل في الحضانة حرارته زادت فجأة وبقى واقع، المشرفة كلمت مامته وهي في الطريق,Medical,,False,ai_assisted_text_only
+train_0046,المظلة فوق الفرشة مسكت نار,Fire,,False,ai_assisted_text_only
+train_0047,كل واحد كلمته بيأكد معلومة بتناقض معلومة التاني، لسه محتاج حد يوضح نوع الواقعة بدل ما أنقل تخمينات,Unclear,,False,ai_assisted_text_only
+train_0048,طفل وقع في الطابور من شدة الحر,Medical,,False,ai_assisted_text_only
+train_0049,أنا عندي معاد تنظيف أسنان,Non-Emergency,,False,ai_assisted_text_only
+train_0050,أنا عامل في مخزن والممر بيولع، باقي العمال خرجوا من ناحية البوابة,Fire,,False,ai_assisted_text_only
+train_0051,ماما بترجع كتير ومش قادرة تشرب وبقت بتغمى عليها,Medical,,False,ai_assisted_text_only
+train_0052,في كذا فرخ بط محبوسين,Out of Scope,,False,ai_assisted_text_only
+train_0053,في حادثة صغيرة شكلها مش بسيطة جوه الباركينج,Road Accident,"The event is described as an accident in a parking area, but no vehicle or collision is explicitly mentioned.",True,ai_assisted_text_only
+train_0054,أخويا جسمه احمر وبعدها قال مش قادر ياخد نفس، أنا بكلمكم من البيت,Medical,,False,ai_assisted_text_only
+train_0055,كشاف بيتشحن ولع في دولاب عندنا,Fire,,False,ai_assisted_text_only
+train_0056,في حادثة لبتاع توصيل عند المدخل الخلفي للمحل، أنا سمعت الخبطة وجيت لقيته بيتوجع,Road Accident,"A delivery-related accident with a bang and pain suggests a traffic incident, but no vehicle is specified.",True,ai_assisted_text_only
+train_0057,سمعت فرامل وبعدها خبطة عند الدوران,Unclear,"Braking followed by a bang suggests a possible collision, but the collision is not confirmed.",True,ai_assisted_text_only
+train_0058,راجل وقع من على الكرسي وبيرتعش بطريقة غريبة,Medical,,False,ai_assisted_text_only
+train_0059,كنت معدي ولقيت حريقة عند الزبالة اللي جنب الموقف,Fire,,False,ai_assisted_text_only
+train_0060,سمعت خبطة عند الأربع شوارع,Unclear,,False,ai_assisted_text_only
+train_0061,عربيتي محتاجة أغير الكاوتش، هي راكنة في الجراج ومفيش حادثة، هحدد معاد مع الصنايعي لما أعرف الأسعار عشان العربية مش بتنزل الشارع دلوقتي,Non-Emergency,,False,ai_assisted_text_only
+train_0062,السطح اللي فوقنا ولع، في خشب على السطح والدخان نازل ناحية السلم، اللي ساكنين في آخر دور نزلوا عند الباب وبيقولوا إن الدخان من فوق,Fire,,False,ai_assisted_text_only
+train_0063,كنت سايق العجلة وعربية خبطتني من ورا، إيدي وجعاني جامد ومش قادر أشيل التليفون,Road Accident,,False,ai_assisted_text_only
+train_0064,أنا مع راجل كبير بيتنفس بصوت غريب، هو مش قادر يكمل جملة,Medical,,False,ai_assisted_text_only
+train_0065,عربية نقل عند المحطة طلع من مقدمتها لهب,Fire,,False,ai_assisted_text_only
+train_0066,النار طالعة من ناحية خرطوم الغاز,Fire,,False,ai_assisted_text_only
+train_0067,الولد منحني على الأرض من وجع بطنه، أبوه بيقول إنه ابتدى فجأة,Medical,,False,ai_assisted_text_only
+train_0068,إحنا الكاوتش ضرب بينا ودخلنا في الحاجز,Road Accident,,False,ai_assisted_text_only
+train_0069,عداد الكهربا بيولع في مدخل البيت,Fire,,False,ai_assisted_text_only
+train_0070,السواق اللي قدامي خبط جامد في عربية جاية من الشارع الجانبي,Road Accident,,False,ai_assisted_text_only
+train_0071,ممكن يكون البلاغ متسجل من الأسبوع اللي فات,Unclear,,False,ai_assisted_text_only
+train_0072,الضلمة خلتني مشوفش العربية الواقفة وخبطت فيها,Road Accident,,False,ai_assisted_text_only
+train_0073,أنا بصور مشهد دكتور وإسعاف، ده لمشروع,Non-Emergency,,False,ai_assisted_text_only
+train_0074,كنت عامل حادثة من سنة والحمد لله كويس، عايز أعرف أجيب محضر قديم منين، أنا عندي صورة المحضر القديم بس محتاج نسخة ورقية للملف بتاع العربية,Non-Emergency,,False,ai_assisted_text_only
+train_0075,ياباشا المكنة اتخبطت واللي راكبها مش بيقوم,Road Accident,,False,ai_assisted_text_only
+train_0076,عنوان العيادات الخارجية فين؟,Non-Emergency,,False,ai_assisted_text_only
+train_0077,إحنا كنا راكبين ميكروباص وعمل حادثة، الكرسي اللي قدام أختي اتكسر وهي بتقول إن ضهرها واجعها، أختي كانت قاعدة ناحية الشباك وخايفة تتحرك عشان الوجع اللي في ضهرها,Road Accident,,False,ai_assisted_text_only
+train_0078,صاحبي انقطع عنه التواصل تماما,Unclear,Loss of contact alone does not establish that a person is missing or that an emergency has occurred.,True,ai_assisted_text_only
+train_0079,السواقين بيشاوروا لبعض عند الميدان,Unclear,Drivers gesturing is not sufficient evidence of a collision; it may be routine traffic communication.,True,ai_assisted_text_only
+train_0080,في حادثة تحت الكوبري جنب السلم، الناس سمعوا الخبطة وجريوا ناحية العربية,Road Accident,,False,ai_assisted_text_only
+train_0081,ابني الصغير مش قادر ياخد نفسه وهو بيعيط، صوته بدأ يضعف من شوية، أنا خايفة عشان صوته كل شوية يقل وهو لسه بيحاول ياخد نفسه,Medical,,False,ai_assisted_text_only
+train_0082,التأمين الطبي بيغطي كشف الأسنان؟,Non-Emergency,,False,ai_assisted_text_only
+train_0083,هو الميدان فيه تحويلة مرور؟ بقالى فترة بعدي من طريق تاني، آخر مرة عديت من هناك كان في شارع مقفول جنب الإشارة بسبب الصيانة,Non-Emergency,,False,ai_assisted_text_only
+train_0084,افتكرته تعبان، وبعدين لقيته بيتكلم عادي,Unclear,The speaker is uncertain whether the person is unwell; normal speech alone does not resolve the condition.,True,ai_assisted_text_only
+train_0085,الفيديو ده فيه بخار من ماكينة القهوة,Non-Emergency,,False,ai_assisted_text_only
+train_0086,هاتوا إسعاف لواحد اتخبط قدام الفرن، من ساعة ما وقع وهو مش راضي يفتح عينه,Medical,The reported injury is clear but the mechanism described as اتخبط is unspecified; a traffic collision is not established.,True,ai_assisted_text_only
+train_0087,زوجتي حامل وحالتها اتغيرت بسرعة بعد نزول الدم، محتاجين إسعاف للبيت,Medical,,False,ai_assisted_text_only
+train_0088,أرجوكي حد يكلمني دلوقتي,Unclear,,False,ai_assisted_text_only
+train_0089,هل المستشفى فيها مدخل للكراسي المتحركة؟,Non-Emergency,,False,ai_assisted_text_only
+train_0090,صاحبي ساكن بالإيجار وفي شخص بيطلب منه فلوس تحت تهديد الإساءة لسمعته، محتاجين نبلغ عن الموضوع,Out of Scope,,False,ai_assisted_text_only
+train_0091,كنت مع جوزي في التاكسي لما حصلت حادثة,Road Accident,,False,ai_assisted_text_only
+train_0092,ابني اتكهرب وبعدها إيده بتوجعه جامد وهو دايخ,Medical,,False,ai_assisted_text_only
+train_0093,ألو أنا خبطت راسي جامد وبعدها عيني مش شايفة كويس,Medical,,False,ai_assisted_text_only
+train_0094,بيقولوا في حد اتطمن على المكان بعد ما اتبلغ عنه، أنا معرفش عمل إيه ولا عنده تأكيد إن مفيش احتياج قائم,Unclear,,False,ai_assisted_text_only
+train_0095,في حريقة في منور العمارة والدخان مالي السلالم,Fire,,False,ai_assisted_text_only
+train_0096,هو صوت إنذار الحريق اللي سجلناه واضح؟,Non-Emergency,,False,ai_assisted_text_only
+train_0097,النار في الورشة شغالة وعامل اتعور منها، العمال بيطلبوا إطفاء الحريق ومساعدة للمصاب، المصاب مع زمايله عند المدخل وصاحب الورشة بيطلب عربية تطفي النار,Fire,Both active fire and an injury are explicit. Fire is the primary incident and Medical is secondary.,True,ai_assisted_text_only
+train_0098,صاحب المحل بيقول إن النار مسكت في المخزن بتاعه,Fire,,False,ai_assisted_text_only
+train_0099,ماما بتقول إن في حاجة تقيلة على صدرها,Medical,,False,ai_assisted_text_only
+train_0100,الناس بتنقل خبر من صفحة مجهولة,Unclear,,False,ai_assisted_text_only
+train_0101,السواقين مش شايفين الحاجز في الضلمة والعربية خبطت فيه,Road Accident,,False,ai_assisted_text_only
+train_0102,في دوشة من ناحية المخزن ومش شايف جواه,Unclear,,False,ai_assisted_text_only
+train_0103,كنت راكب مع أخويا وفجأة العربية قلبت,Road Accident,,False,ai_assisted_text_only
+train_0104,العربيات خبطت عند أول المنحدر وهو كله مية، اللي واقفين بيشاوروا للسواقين يهدوا,Road Accident,,False,ai_assisted_text_only
+train_0105,راجل كان بيعدي الشارع، العربية خبطته ومشيت، أنا وقفت معاه ومش عارف أوصل لحد من أهله، الراجل كان معدي عند الموقف والناس شافت العربية وهي بتبعد عنه,Road Accident,,False,ai_assisted_text_only
+train_0106,باب العمارة اتعوج بعد ما جزء من الحيطة اتحرك، السكان مش عارفين يطلبوا مساعدة منين,Out of Scope,,False,ai_assisted_text_only
+train_0107,في نار مسكت في المرتبة بتاعة السرير,Fire,,False,ai_assisted_text_only
+train_0108,عايز أعرف الجو هيبقى عامل إزاي عشان الرحلة، هنطلع من بدري، عندنا نشاط مع مجموعة من الزملاء وعايزين نختار مكان مناسب للجو,Non-Emergency,,False,ai_assisted_text_only
+train_0109,كابينة الكهربا بابها مفتوح,Out of Scope,An open electrical cabinet suggests an infrastructure hazard; the degree of immediate danger is not stated.,True,ai_assisted_text_only
+train_0110,الناس بتجري ناحية المحل ومش عارف إيه الموضوع، أنا جيت دلوقتي مشوفتش البداية,Unclear,,False,ai_assisted_text_only
+train_0111,سمعت الحارس بينادي ونزلت لقيت نار في الجراج، المكان تحت عمارة فيها ناس,Fire,,False,ai_assisted_text_only
+train_0112,سواق حاول يفادي كلب في الطريق وخبط في سور، العربية اتكسرت من قدام وهو لسه فيها، أنا بكلمكم من مكان قريب من السور اللي العربية خبطت فيه,Road Accident,,False,ai_assisted_text_only
+train_0113,الإنذار كان تجربة ومفيش دخان ولا نار، المسؤول بلغنا إن كل حاجة تمام,Non-Emergency,,False,ai_assisted_text_only
+train_0114,الجهاز بيطلع تنبيه كل فترة واللي موجودين مش عارفين وظيفته، مفيش حد حدد نوع الموقف اللي ممكن يكون سببه,Unclear,,False,ai_assisted_text_only

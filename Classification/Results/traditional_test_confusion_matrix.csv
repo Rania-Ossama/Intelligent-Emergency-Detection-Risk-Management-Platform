@@ -1,0 +1,7 @@
+,Road Accident,Fire,Medical,Non-Emergency,Unclear,Out of Scope
+Road Accident,56,0,3,0,1,0
+Fire,0,59,0,1,0,0
+Medical,3,0,53,0,3,1
+Non-Emergency,0,4,0,35,1,0
+Unclear,2,0,2,1,13,2
+Out of Scope,0,2,6,0,4,8

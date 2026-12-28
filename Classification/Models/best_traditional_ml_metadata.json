@@ -1,0 +1,19 @@
+{
+    "model": "Logistic Regression",
+    "feature_extraction": "Combined TF-IDF",
+    "regularization_alpha": 0.1,
+    "training_samples": 2280,
+    "validation_samples": 220,
+    "validation_accuracy": 0.9,
+    "validation_macro_f1": 0.9030619201350909,
+    "emergency_recall": 0.9666666666666667,
+    "selection_metric": "Validation Macro F1",
+    "label_mapping": {
+        "Road Accident": 0,
+        "Fire": 1,
+        "Medical": 2,
+        "Non-Emergency": 3,
+        "Unclear": 4,
+        "Out of Scope": 5
+    }
+}

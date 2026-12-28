@@ -1,0 +1,221 @@
+﻿review_id,text_id,classification_label,final_split
+validation_0001,UNC_NEW_09_07_a,Unclear,validation
+validation_0002,OOS_NEW_13_05_a,Out of Scope,validation
+validation_0003,F_20_10_b,Fire,validation
+validation_0004,OOS_NEW_15_01_a,Out of Scope,validation
+validation_0005,N_03_01_b,Non-Emergency,validation
+validation_0006,UNC_NEW_08_08_b,Unclear,validation
+validation_0007,OOS_NEW_14_07_a,Out of Scope,validation
+validation_0008,OOS_NEW_16_05_b,Out of Scope,validation
+validation_0009,M_14_07_a,Medical,validation
+validation_0010,OOS_NEW_13_02_a,Out of Scope,validation
+validation_0011,UNC_NEW_08_01_a,Unclear,validation
+validation_0012,N_03_10_a,Non-Emergency,validation
+validation_0013,OOS_NEW_15_06_a,Out of Scope,validation
+validation_0014,U_02_01_b,Unclear,validation
+validation_0015,M_14_02_a,Medical,validation
+validation_0016,OOS_NEW_16_10_a,Out of Scope,validation
+validation_0017,OOS_NEW_14_08_b,Out of Scope,validation
+validation_0018,F_20_10_a,Fire,validation
+validation_0019,OOS_NEW_15_09_b,Out of Scope,validation
+validation_0020,M_14_08_a,Medical,validation
+validation_0021,OOS_NEW_15_05_b,Out of Scope,validation
+validation_0022,F_20_08_b,Fire,validation
+validation_0023,OOS_NEW_16_06_a,Out of Scope,validation
+validation_0024,U_02_04_a,Unclear,validation
+validation_0025,UNC_NEW_09_04_b,Unclear,validation
+validation_0026,OOS_NEW_16_01_b,Out of Scope,validation
+validation_0027,F_20_01_a,Fire,validation
+validation_0028,U_02_04_b,Unclear,validation
+validation_0029,M_14_04_b,Medical,validation
+validation_0030,OOS_NEW_13_08_a,Out of Scope,validation
+validation_0031,UNC_NEW_08_06_b,Unclear,validation
+validation_0032,U_02_05_a,Unclear,validation
+validation_0033,UNC_NEW_08_05_a,Unclear,validation
+validation_0034,OOS_NEW_15_09_a,Out of Scope,validation
+validation_0035,N_03_09_b,Non-Emergency,validation
+validation_0036,UNC_NEW_08_05_b,Unclear,validation
+validation_0037,R_28_06_a,Road Accident,validation
+validation_0038,UNC_NEW_09_10_a,Unclear,validation
+validation_0039,OOS_NEW_13_01_b,Out of Scope,validation
+validation_0040,UNC_NEW_08_01_b,Unclear,validation
+validation_0041,N_03_08_a,Non-Emergency,validation
+validation_0042,OOS_NEW_15_07_b,Out of Scope,validation
+validation_0043,UNC_NEW_09_01_a,Unclear,validation
+validation_0044,U_02_06_a,Unclear,validation
+validation_0045,R_28_04_a,Road Accident,validation
+validation_0046,OOS_NEW_16_09_b,Out of Scope,validation
+validation_0047,UNC_NEW_08_07_b,Unclear,validation
+validation_0048,OOS_NEW_13_01_a,Out of Scope,validation
+validation_0049,UNC_NEW_09_02_a,Unclear,validation
+validation_0050,OOS_NEW_14_02_a,Out of Scope,validation
+validation_0051,OOS_NEW_16_08_b,Out of Scope,validation
+validation_0052,F_20_02_b,Fire,validation
+validation_0053,N_03_07_a,Non-Emergency,validation
+validation_0054,OOS_NEW_15_03_b,Out of Scope,validation
+validation_0055,UNC_NEW_09_09_b,Unclear,validation
+validation_0056,M_14_07_b,Medical,validation
+validation_0057,N_03_03_b,Non-Emergency,validation
+validation_0058,R_28_03_b,Road Accident,validation
+validation_0059,OOS_NEW_16_03_b,Out of Scope,validation
+validation_0060,F_20_04_b,Fire,validation
+validation_0061,M_14_09_b,Medical,validation
+validation_0062,F_20_07_a,Fire,validation
+validation_0063,UNC_NEW_09_10_b,Unclear,validation
+validation_0064,U_02_10_a,Unclear,validation
+validation_0065,OOS_NEW_13_09_a,Out of Scope,validation
+validation_0066,OOS_NEW_14_09_a,Out of Scope,validation
+validation_0067,OOS_NEW_14_02_b,Out of Scope,validation
+validation_0068,U_02_05_b,Unclear,validation
+validation_0069,UNC_NEW_08_07_a,Unclear,validation
+validation_0070,OOS_NEW_15_04_a,Out of Scope,validation
+validation_0071,OOS_NEW_13_08_b,Out of Scope,validation
+validation_0072,R_28_10_a,Road Accident,validation
+validation_0073,U_02_03_b,Unclear,validation
+validation_0074,F_20_02_a,Fire,validation
+validation_0075,U_02_06_b,Unclear,validation
+validation_0076,F_20_06_a,Fire,validation
+validation_0077,U_02_07_b,Unclear,validation
+validation_0078,UNC_NEW_08_03_a,Unclear,validation
+validation_0079,OOS_NEW_13_06_a,Out of Scope,validation
+validation_0080,R_28_05_b,Road Accident,validation
+validation_0081,UNC_NEW_09_03_a,Unclear,validation
+validation_0082,OOS_NEW_14_09_b,Out of Scope,validation
+validation_0083,R_28_01_b,Road Accident,validation
+validation_0084,M_14_10_a,Medical,validation
+validation_0085,UNC_NEW_09_08_b,Unclear,validation
+validation_0086,F_20_05_b,Fire,validation
+validation_0087,OOS_NEW_14_10_a,Out of Scope,validation
+validation_0088,U_02_02_b,Unclear,validation
+validation_0089,OOS_NEW_13_04_a,Out of Scope,validation
+validation_0090,OOS_NEW_14_07_b,Out of Scope,validation
+validation_0091,OOS_NEW_16_04_a,Out of Scope,validation
+validation_0092,F_20_08_a,Fire,validation
+validation_0093,F_20_05_a,Fire,validation
+validation_0094,U_02_09_a,Unclear,validation
+validation_0095,N_03_01_a,Non-Emergency,validation
+validation_0096,OOS_NEW_13_07_b,Out of Scope,validation
+validation_0097,UNC_NEW_08_10_a,Unclear,validation
+validation_0098,R_28_04_b,Road Accident,validation
+validation_0099,M_14_01_a,Medical,validation
+validation_0100,OOS_NEW_13_04_b,Out of Scope,validation
+validation_0101,N_03_09_a,Non-Emergency,validation
+validation_0102,R_28_07_b,Road Accident,validation
+validation_0103,UNC_NEW_09_03_b,Unclear,validation
+validation_0104,R_28_10_b,Road Accident,validation
+validation_0105,M_14_09_a,Medical,validation
+validation_0106,OOS_NEW_13_03_a,Out of Scope,validation
+validation_0107,UNC_NEW_08_09_b,Unclear,validation
+validation_0108,M_14_03_a,Medical,validation
+validation_0109,N_03_05_b,Non-Emergency,validation
+validation_0110,OOS_NEW_16_08_a,Out of Scope,validation
+validation_0111,OOS_NEW_15_02_b,Out of Scope,validation
+validation_0112,F_20_04_a,Fire,validation
+validation_0113,F_20_09_b,Fire,validation
+validation_0114,UNC_NEW_09_09_a,Unclear,validation
+validation_0115,OOS_NEW_16_06_b,Out of Scope,validation
+validation_0116,OOS_NEW_16_02_b,Out of Scope,validation
+validation_0117,M_14_06_b,Medical,validation
+validation_0118,R_28_07_a,Road Accident,validation
+validation_0119,UNC_NEW_08_10_b,Unclear,validation
+validation_0120,OOS_NEW_13_10_b,Out of Scope,validation
+validation_0121,UNC_NEW_09_04_a,Unclear,validation
+validation_0122,OOS_NEW_13_10_a,Out of Scope,validation
+validation_0123,UNC_NEW_08_08_a,Unclear,validation
+validation_0124,M_14_10_b,Medical,validation
+validation_0125,U_02_03_a,Unclear,validation
+validation_0126,OOS_NEW_14_03_a,Out of Scope,validation
+validation_0127,OOS_NEW_15_08_a,Out of Scope,validation
+validation_0128,OOS_NEW_15_01_b,Out of Scope,validation
+validation_0129,UNC_NEW_09_05_a,Unclear,validation
+validation_0130,OOS_NEW_15_10_a,Out of Scope,validation
+validation_0131,OOS_NEW_14_04_b,Out of Scope,validation
+validation_0132,N_03_02_a,Non-Emergency,validation
+validation_0133,OOS_NEW_14_06_a,Out of Scope,validation
+validation_0134,M_14_05_a,Medical,validation
+validation_0135,M_14_02_b,Medical,validation
+validation_0136,OOS_NEW_13_02_b,Out of Scope,validation
+validation_0137,M_14_08_b,Medical,validation
+validation_0138,UNC_NEW_09_02_b,Unclear,validation
+validation_0139,U_02_10_b,Unclear,validation
+validation_0140,OOS_NEW_14_03_b,Out of Scope,validation
+validation_0141,OOS_NEW_14_01_b,Out of Scope,validation
+validation_0142,N_03_10_b,Non-Emergency,validation
+validation_0143,N_03_06_a,Non-Emergency,validation
+validation_0144,OOS_NEW_15_03_a,Out of Scope,validation
+validation_0145,R_28_06_b,Road Accident,validation
+validation_0146,M_14_05_b,Medical,validation
+validation_0147,OOS_NEW_14_05_a,Out of Scope,validation
+validation_0148,M_14_04_a,Medical,validation
+validation_0149,OOS_NEW_13_03_b,Out of Scope,validation
+validation_0150,OOS_NEW_13_07_a,Out of Scope,validation
+validation_0151,U_02_02_a,Unclear,validation
+validation_0152,UNC_NEW_08_03_b,Unclear,validation
+validation_0153,R_28_02_a,Road Accident,validation
+validation_0154,UNC_NEW_09_07_b,Unclear,validation
+validation_0155,OOS_NEW_15_10_b,Out of Scope,validation
+validation_0156,OOS_NEW_14_06_b,Out of Scope,validation
+validation_0157,OOS_NEW_16_03_a,Out of Scope,validation
+validation_0158,N_03_08_b,Non-Emergency,validation
+validation_0159,U_02_07_a,Unclear,validation
+validation_0160,N_03_04_a,Non-Emergency,validation
+validation_0161,R_28_08_b,Road Accident,validation
+validation_0162,UNC_NEW_08_06_a,Unclear,validation
+validation_0163,F_20_03_a,Fire,validation
+validation_0164,N_03_02_b,Non-Emergency,validation
+validation_0165,OOS_NEW_15_08_b,Out of Scope,validation
+validation_0166,OOS_NEW_16_01_a,Out of Scope,validation
+validation_0167,R_28_03_a,Road Accident,validation
+validation_0168,N_03_07_b,Non-Emergency,validation
+validation_0169,N_03_05_a,Non-Emergency,validation
+validation_0170,F_20_01_b,Fire,validation
+validation_0171,OOS_NEW_16_07_b,Out of Scope,validation
+validation_0172,UNC_NEW_09_06_b,Unclear,validation
+validation_0173,R_28_02_b,Road Accident,validation
+validation_0174,OOS_NEW_14_04_a,Out of Scope,validation
+validation_0175,R_28_09_b,Road Accident,validation
+validation_0176,OOS_NEW_15_07_a,Out of Scope,validation
+validation_0177,UNC_NEW_09_08_a,Unclear,validation
+validation_0178,OOS_NEW_15_02_a,Out of Scope,validation
+validation_0179,OOS_NEW_16_05_a,Out of Scope,validation
+validation_0180,N_03_04_b,Non-Emergency,validation
+validation_0181,U_02_08_a,Unclear,validation
+validation_0182,UNC_NEW_08_04_b,Unclear,validation
+validation_0183,M_14_01_b,Medical,validation
+validation_0184,OOS_NEW_14_08_a,Out of Scope,validation
+validation_0185,OOS_NEW_16_09_a,Out of Scope,validation
+validation_0186,OOS_NEW_14_05_b,Out of Scope,validation
+validation_0187,F_20_06_b,Fire,validation
+validation_0188,U_02_01_a,Unclear,validation
+validation_0189,R_28_09_a,Road Accident,validation
+validation_0190,R_28_05_a,Road Accident,validation
+validation_0191,U_02_08_b,Unclear,validation
+validation_0192,OOS_NEW_14_01_a,Out of Scope,validation
+validation_0193,OOS_NEW_16_07_a,Out of Scope,validation
+validation_0194,OOS_NEW_15_04_b,Out of Scope,validation
+validation_0195,OOS_NEW_15_06_b,Out of Scope,validation
+validation_0196,UNC_NEW_09_05_b,Unclear,validation
+validation_0197,N_03_06_b,Non-Emergency,validation
+validation_0198,OOS_NEW_13_09_b,Out of Scope,validation
+validation_0199,OOS_NEW_16_04_b,Out of Scope,validation
+validation_0200,U_02_09_b,Unclear,validation
+validation_0201,R_28_01_a,Road Accident,validation
+validation_0202,OOS_NEW_13_05_b,Out of Scope,validation
+validation_0203,UNC_NEW_09_06_a,Unclear,validation
+validation_0204,OOS_NEW_13_06_b,Out of Scope,validation
+validation_0205,UNC_NEW_08_02_b,Unclear,validation
+validation_0206,R_28_08_a,Road Accident,validation
+validation_0207,UNC_NEW_08_09_a,Unclear,validation
+validation_0208,M_14_03_b,Medical,validation
+validation_0209,OOS_NEW_16_02_a,Out of Scope,validation
+validation_0210,F_20_07_b,Fire,validation
+validation_0211,UNC_NEW_09_01_b,Unclear,validation
+validation_0212,OOS_NEW_16_10_b,Out of Scope,validation
+validation_0213,F_20_09_a,Fire,validation
+validation_0214,OOS_NEW_15_05_a,Out of Scope,validation
+validation_0215,M_14_06_a,Medical,validation
+validation_0216,UNC_NEW_08_04_a,Unclear,validation
+validation_0217,N_03_03_a,Non-Emergency,validation
+validation_0218,F_20_03_b,Fire,validation
+validation_0219,OOS_NEW_14_10_b,Out of Scope,validation
+validation_0220,UNC_NEW_08_02_a,Unclear,validation

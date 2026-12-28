@@ -1,0 +1,115 @@
+﻿review_id,text_id,classification_label,final_split
+train_0001,R_08_09_a,Road Accident,train
+train_0002,F_05_04_b,Fire,train
+train_0003,M_23_01_b,Medical,train
+train_0004,OOS_NEW_09_03_b,Out of Scope,train
+train_0005,F_12_06_b,Fire,train
+train_0006,M_29_03_b,Medical,train
+train_0007,OOS_NEW_10_04_a,Out of Scope,train
+train_0008,OOS_NEW_06_04_a,Out of Scope,train
+train_0009,N_04_09_a,Non-Emergency,train
+train_0010,F_15_03_a,Fire,train
+train_0011,UNC_NEW_03_07_b,Unclear,train
+train_0012,M_18_10_a,Medical,train
+train_0013,R_11_09_a,Road Accident,train
+train_0014,U_13_09_b,Out of Scope,train
+train_0015,F_24_03_a,Fire,train
+train_0016,F_01_03_a,Fire,train
+train_0017,OOS_NEW_12_05_a,Out of Scope,train
+train_0018,M_06_10_a,Medical,train
+train_0019,R_09_02_a,Road Accident,train
+train_0020,N_11_07_a,Non-Emergency,train
+train_0021,U_01_04_a,Unclear,train
+train_0022,R_22_05_b,Road Accident,train
+train_0023,F_16_02_b,Fire,train
+train_0024,M_12_09_a,Medical,train
+train_0025,OOS_NEW_07_04_b,Out of Scope,train
+train_0026,U_12_07_a,Out of Scope,train
+train_0027,U_07_09_a,Unclear,train
+train_0028,F_29_06_a,Fire,train
+train_0029,M_28_09_a,Medical,train
+train_0030,U_06_03_a,Unclear,train
+train_0031,R_06_08_a,Road Accident,train
+train_0032,F_19_07_b,Fire,train
+train_0033,M_11_04_a,Medical,train
+train_0034,U_03_04_b,Unclear,train
+train_0035,F_10_07_a,Fire,train
+train_0036,M_15_04_b,Medical,train
+train_0037,OOS_NEW_02_07_b,Out of Scope,train
+train_0038,OOS_NEW_05_04_b,Out of Scope,train
+train_0039,M_08_04_a,Medical,train
+train_0040,M_25_04_a,Medical,train
+train_0041,F_06_07_a,Fire,train
+train_0042,N_13_09_a,Non-Emergency,train
+train_0043,OOS_NEW_04_10_b,Out of Scope,train
+train_0044,M_22_01_a,Medical,train
+train_0045,M_17_06_b,Medical,train
+train_0046,F_21_08_a,Fire,train
+train_0047,UNC_NEW_06_09_b,Unclear,train
+train_0048,M_16_04_a,Medical,train
+train_0049,N_14_07_a,Non-Emergency,train
+train_0050,F_08_07_b,Fire,train
+train_0051,M_27_02_a,Medical,train
+train_0052,OOS_NEW_08_07_a,Out of Scope,train
+train_0053,R_13_06_a,Road Accident,train
+train_0054,M_07_08_b,Medical,train
+train_0055,F_26_07_a,Fire,train
+train_0056,R_20_07_b,Road Accident,train
+train_0057,R_26_10_a,Road Accident,train
+train_0058,M_05_05_a,Medical,train
+train_0059,F_09_08_a,Fire,train
+train_0060,R_12_07_a,Road Accident,train
+train_0061,N_06_01_b,Non-Emergency,train
+train_0062,F_17_01_b,Fire,train
+train_0063,R_07_04_b,Road Accident,train
+train_0064,M_02_09_b,Medical,train
+train_0065,F_04_08_a,Fire,train
+train_0066,F_22_02_a,Fire,train
+train_0067,M_21_06_b,Medical,train
+train_0068,R_24_03_a,Road Accident,train
+train_0069,F_07_01_a,Fire,train
+train_0070,R_01_09_a,Road Accident,train
+train_0071,UNC_NEW_02_06_a,Unclear,train
+train_0072,R_17_08_a,Road Accident,train
+train_0073,N_12_06_a,Non-Emergency,train
+train_0074,N_07_02_b,Non-Emergency,train
+train_0075,R_04_10_a,Road Accident,train
+train_0076,N_01_04_a,Non-Emergency,train
+train_0077,R_05_02_b,Road Accident,train
+train_0078,OOS_NEW_01_06_a,Out of Scope,train
+train_0079,U_11_08_a,Unclear,train
+train_0080,R_16_07_b,Road Accident,train
+train_0081,M_24_02_b,Medical,train
+train_0082,N_18_09_a,Non-Emergency,train
+train_0083,N_05_02_b,Non-Emergency,train
+train_0084,UNC_NEW_01_07_a,Unclear,train
+train_0085,N_17_05_a,Non-Emergency,train
+train_0086,R_03_06_b,Road Accident,train
+train_0087,M_13_10_b,Medical,train
+train_0088,U_10_09_a,Unclear,train
+train_0089,N_19_01_a,Non-Emergency,train
+train_0090,OOS_NEW_03_06_b,Out of Scope,train
+train_0091,R_25_10_a,Road Accident,train
+train_0092,M_20_09_a,Medical,train
+train_0093,M_10_09_a,Medical,train
+train_0094,UNC_NEW_05_08_b,Unclear,train
+train_0095,F_02_07_a,Fire,train
+train_0096,N_10_06_a,Non-Emergency,train
+train_0097,F_28_02_b,Fire,train
+train_0098,F_03_09_a,Fire,train
+train_0099,M_01_04_a,Medical,train
+train_0100,UNC_NEW_04_06_a,Unclear,train
+train_0101,R_15_10_a,Road Accident,train
+train_0102,U_04_09_a,Unclear,train
+train_0103,R_02_06_a,Road Accident,train
+train_0104,R_14_10_b,Road Accident,train
+train_0105,R_10_01_b,Road Accident,train
+train_0106,U_14_08_b,Out of Scope,train
+train_0107,F_27_02_a,Fire,train
+train_0108,N_20_02_b,Non-Emergency,train
+train_0109,OOS_NEW_11_02_a,Out of Scope,train
+train_0110,U_05_04_b,Unclear,train
+train_0111,F_18_07_b,Fire,train
+train_0112,R_23_01_b,Road Accident,train
+train_0113,N_09_06_b,Non-Emergency,train
+train_0114,UNC_NEW_07_05_b,Unclear,train
