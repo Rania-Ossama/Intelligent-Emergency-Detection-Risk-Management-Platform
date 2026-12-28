@@ -1,0 +1,19 @@
+﻿Model,Category,Keyword,Reference Count,Detected Count,Missed Count,Recall (%)
+Whisper,Road Accident,حادثة,8,1,7,12.5
+Whisper,Road Accident,عربية,68,67,1,98.52941176470588
+Whisper,Road Accident,تصادم,6,4,2,66.66666666666666
+Whisper,Fire,حريق,12,11,1,91.66666666666666
+Whisper,Fire,نار,28,28,0,100.0
+Whisper,Fire,حريقة,10,9,1,90.0
+Whisper,Fire,دخان,18,17,1,94.44444444444444
+Whisper,Fire,مطافي,4,4,0,100.0
+Whisper,Medical,اسعاف,8,8,0,100.0
+Voxtral,Road Accident,حادثة,8,6,2,75.0
+Voxtral,Road Accident,عربية,68,67,1,98.52941176470588
+Voxtral,Road Accident,تصادم,6,4,2,66.66666666666666
+Voxtral,Fire,حريق,12,12,0,100.0
+Voxtral,Fire,نار,28,24,4,85.71428571428571
+Voxtral,Fire,حريقة,10,7,3,70.0
+Voxtral,Fire,دخان,18,17,1,94.44444444444444
+Voxtral,Fire,مطافي,4,3,1,75.0
+Voxtral,Medical,اسعاف,8,8,0,100.0

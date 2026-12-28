@@ -1,0 +1,4 @@
+Dataset,Correct Words_Before,Substitutions_Before,Deletions_Before,Insertions_Before,Correct Words_After,Substitutions_After,Deletions_After,Insertions_After,Substitutions_Reduction,Deletions_Reduction,Insertions_Reduction
+mgb3,6860,1855,1067,441,6454,1886,1442,394,-31,-375,47
+synthetic,5555,501,52,54,5284,305,519,15,196,-467,39
+Overall,12415,2356,1119,495,11738,2191,1961,409,165,-842,86

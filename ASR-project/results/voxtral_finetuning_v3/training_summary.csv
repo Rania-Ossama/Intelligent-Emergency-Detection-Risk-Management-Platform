@@ -1,0 +1,2 @@
+Version,Method,Learning Rate,MGB3 Samples,Synthetic Samples,Optimizer Steps,First Loss,Last Loss,Average Loss,Peak VRAM,Training Time (min)
+V3,QLoRA,1e-05,50,50,25,1.126303717494011,1.3565303832292557,1.2509507152438164,5.662662029266357,1.7621795574824015

@@ -1,0 +1,7 @@
+﻿Model,Category,Reference Count,Detected Count,Missed Count,Recall (%)
+Voxtral,Fire,72,63,9,87.5
+Voxtral,Medical,8,8,0,100.0
+Voxtral,Road Accident,82,77,5,93.90243902439023
+Whisper,Fire,72,69,3,95.83333333333334
+Whisper,Medical,8,8,0,100.0
+Whisper,Road Accident,82,72,10,87.8048780487805

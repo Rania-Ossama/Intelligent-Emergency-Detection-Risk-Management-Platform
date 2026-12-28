@@ -1,0 +1,10 @@
+Model,Dataset,Samples,WER (%),CER (%),Deletions,Average PAD (%)
+Before,mgb3,2,55.696,31.204,22,62.15
+Before,synthetic,2,14.634,4.11,0,59.48
+Before,Overall,4,41.667,21.725,22,60.82
+Checkpoint 25,mgb3,2,89.873,82.31,64,79.38
+Checkpoint 25,synthetic,2,17.073,5.479,0,62.89
+Checkpoint 25,Overall,4,65.0,55.431,64,71.14
+Checkpoint 5,mgb3,2,55.696,31.204,22,62.15
+Checkpoint 5,synthetic,2,17.073,4.566,0,62.19
+Checkpoint 5,Overall,4,42.5,21.885,22,62.17

@@ -1,0 +1,4 @@
+Model,Dataset,Samples,WER (%),CER (%),Correct Words,Substitutions,Deletions,Insertions
+Voxtral Baseline,mgb3,175,34.37947250051114,17.868206983390962,6860,1855,1067,441
+Voxtral Baseline,synthetic,476,9.937786509495742,3.065416960903897,5555,501,52,54
+Voxtral Baseline,Overall,651,24.984266834487098,12.187911857809748,12415,2356,1119,495

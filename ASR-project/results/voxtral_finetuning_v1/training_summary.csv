@@ -1,0 +1,2 @@
+Model,Method,Quantization,Epochs,Training Samples,Optimizer Steps,Average Training Loss,First Step Loss,Last Step Loss
+Voxtral Mini 4B Realtime Arabic,QLoRA,4-bit,1,388,97,0.37008269642450914,1.645243674516678,0.1031765984371304
